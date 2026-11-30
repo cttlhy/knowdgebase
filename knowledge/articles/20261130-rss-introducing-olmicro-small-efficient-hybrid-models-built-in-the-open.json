@@ -1,0 +1,27 @@
+{
+  "id": "rss-30202616-015",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/olmicro",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "date": "Mon, 30 Nov 2026 16:17:39 GMT",
+  "popularity": "",
+  "summary": "AllenAI 发布 Olmicro 系列小型高效混合模型，采用开放构建方式，强调小体积与高效率，并公开模型与训练细节。",
+  "highlights": [
+    "Olmicro 是小型高效混合模型系列",
+    "由 AllenAI 发布",
+    "采用开放构建方式",
+    "在 Hugging Face 博客公布"
+  ],
+  "score": 7,
+  "tags": [
+    "Olmicro",
+    "AllenAI",
+    "混合模型",
+    "小型模型",
+    "高效模型",
+    "开放构建",
+    "Hugging Face"
+  ]
+}

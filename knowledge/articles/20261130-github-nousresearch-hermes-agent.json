@@ -1,0 +1,24 @@
+{
+  "id": "github-20261130-006",
+  "title": "NousResearch/hermes-agent",
+  "source": "github",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "status": "draft",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "date": "2026-11-30",
+  "popularity": "stars:267255",
+  "summary": "NousResearch/hermes-agent 是一个 GitHub 上的开源 AI 代理项目，其核心理念是打造一个能够随用户需求和使用场景不断成长与进化的智能代理。",
+  "highlights": [
+    "项目定位为可随用户成长的智能代理",
+    "由 NousResearch 团队开发维护",
+    "托管于 GitHub 平台，便于社区参与和协作"
+  ],
+  "score": 6,
+  "tags": [
+    "AI Agent",
+    "开源项目",
+    "NousResearch",
+    "智能代理",
+    "GitHub"
+  ]
+}

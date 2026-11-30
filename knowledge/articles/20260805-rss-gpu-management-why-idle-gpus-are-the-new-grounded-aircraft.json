@@ -20,5 +20,10 @@
     "AI基础设施",
     "成本控制",
     "调度策略"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261130"
+  }
 }

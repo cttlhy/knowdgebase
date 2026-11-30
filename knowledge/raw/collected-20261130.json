@@ -1,0 +1,353 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:484659",
+    "content": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "summary": "morluto/rea 是一个利用智能体对任意对象进行逆向工程的工具，覆盖从应用行为到原生二进制文件的分析。",
+    "score": 7,
+    "tags": [
+      "逆向工程",
+      "智能体",
+      "二进制分析",
+      "GitHub项目"
+    ],
+    "highlights": [
+      "使用智能体进行逆向工程",
+      "覆盖应用行为到原生二进制文件"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:395480",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调其能够真正执行任务，并以龙虾为品牌形象。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "GitHub"
+    ],
+    "highlights": [
+      "跨操作系统和平台",
+      "强调实际执行任务能力",
+      "龙虾品牌形象"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:336329",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "mattpocock/skills 是一个 GitHub 仓库，提供面向真实工程师的技能集合，内容直接来自作者的 .agents 目录。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "技能",
+      "工程师",
+      "agents"
+    ],
+    "highlights": [
+      "面向真实工程师的技能",
+      "内容来自作者的 .agents 目录"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:330671",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个在 GitHub 上发布的智能体技能框架与软件开发方法论，强调实用性和有效性。",
+    "score": 7,
+    "tags": [
+      "agentic skills",
+      "software development",
+      "methodology",
+      "framework",
+      "GitHub"
+    ],
+    "highlights": [
+      "智能体技能框架",
+      "软件开发方法论",
+      "强调实用性"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:313567",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编码代理的性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、本能、记忆、安全和研究优先的开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编码代理",
+      "性能优化",
+      "开发工具",
+      "Claude Code",
+      "Cursor"
+    ],
+    "highlights": [
+      "代理性能优化系统",
+      "支持多种 AI 编码工具",
+      "包含技能、记忆与安全模块",
+      "研究优先的开发方式"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:267255",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 上的开源 AI 代理项目，其核心理念是打造一个能够随用户需求和使用场景不断成长与进化的智能代理。",
+    "score": 6,
+    "tags": [
+      "AI Agent",
+      "开源项目",
+      "NousResearch",
+      "智能代理",
+      "GitHub"
+    ],
+    "highlights": [
+      "项目定位为可随用户成长的智能代理",
+      "由 NousResearch 团队开发维护",
+      "托管于 GitHub 平台，便于社区参与和协作"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:237501",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM编码",
+      "提示工程",
+      "Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:230227",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码智能体项目，托管于 GitHub。",
+    "score": 6,
+    "tags": [
+      "开源",
+      "编码智能体",
+      "GitHub",
+      "AI 编程"
+    ],
+    "highlights": [
+      "开源编码智能体",
+      "GitHub 托管"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:213666",
+    "content": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+    "summary": "Firecrawl 是一个知识基础设施项目，旨在让 AI 智能体更智能，通过单一 API 提供搜索、抓取以及访问 550 多个数据提供商的能力。",
+    "score": 8,
+    "tags": [
+      "知识基础设施",
+      "API",
+      "数据抓取",
+      "AI智能体",
+      "搜索"
+    ],
+    "highlights": [
+      "通过单一 API 搜索、抓取和访问 550 多个数据提供商",
+      "旨在让 AI 智能体更智能的知识基础设施"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-11-30",
+    "popularity": "stars:212613",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个采用 fair-code 模式的工作流自动化平台，原生支持 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "可视化编程",
+      "集成平台",
+      "自托管"
+    ],
+    "highlights": [
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "url": "https://arxiv.org/abs/1809.10756",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Mon, 30 Nov 2026 12:47:51 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtjgym/introduction_probabilistic\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该条目指向 arXiv 论文《An Introduction to Probabilistic Programming》（2021），并附有 Lobsters 评论页链接，但未提供论文正文或评论内容。",
+    "score": 3,
+    "tags": [
+      "probabilistic programming",
+      "arXiv",
+      "Lobsters",
+      "paper"
+    ],
+    "highlights": [
+      "标题为 An Introduction to Probabilistic Programming (2021)",
+      "链接指向 arXiv 摘要页 1809.10756",
+      "内容仅包含 Lobsters 评论链接"
+    ]
+  },
+  {
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "url": "https://arxiv.org/html/2605.10754",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Sun, 29 Nov 2026 12:42:55 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该内容是一条指向 arXiv 论文《The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents》的链接，附带 Lobste.rs 评论页链接，未提供论文正文或摘要。",
+    "score": 3,
+    "tags": [
+      "agent",
+      "cybernetics",
+      "foundation agents",
+      "arXiv",
+      "Lobste.rs"
+    ],
+    "highlights": [
+      "标题提出'Agent Cybernetics'作为基础智能体缺失的科学",
+      "内容仅为链接，缺少论文实质信息"
+    ]
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "popularity": "",
+    "content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "summary": "Netomi 的 Agentic Digital Experience Studio 利用 OpenAI 的前沿智能，在每位客户探索品牌数字世界时为其塑造个性化体验，从而为企业解锁智能体网络。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "Netomi",
+      "企业AI",
+      "智能体",
+      "客户体验"
+    ],
+    "highlights": [
+      "Netomi 的 Agentic Digital Experience Studio 使用 OpenAI 的前沿智能",
+      "在每位客户探索品牌数字世界时为其塑造个性化体验",
+      "为企业解锁智能体网络"
+    ]
+  },
+  {
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "score": 7,
+    "tags": [
+      "AI safety",
+      "AI governance",
+      "OpenAI",
+      "standards"
+    ],
+    "highlights": [
+      "Proposes a starting point for shared AI safety standards",
+      "Aims to ensure people remain in control as AI becomes more capable"
+    ]
+  },
+  {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 30 Nov 2026 16:17:39 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "AllenAI 发布 Olmicro 系列小型高效混合模型，采用开放构建方式，强调小体积与高效率，并公开模型与训练细节。",
+    "score": 7,
+    "tags": [
+      "Olmicro",
+      "AllenAI",
+      "混合模型",
+      "小型模型",
+      "高效模型",
+      "开放构建",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "Olmicro 是小型高效混合模型系列",
+      "由 AllenAI 发布",
+      "采用开放构建方式",
+      "在 Hugging Face 博客公布"
+    ]
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "Granite Docling V2 是 IBM 推出的紧凑型视觉语言模型，用于端到端文档转换，可将文档图像直接转换为结构化格式。",
+    "score": 8,
+    "tags": [
+      "视觉语言模型",
+      "文档转换",
+      "IBM Granite",
+      "端到端",
+      "紧凑模型"
+    ],
+    "highlights": [
+      "端到端文档转换",
+      "紧凑型视觉语言模型",
+      "IBM Granite 系列"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "github-20261203-003",
+  "title": "mattpocock/skills",
+  "source": "github",
+  "source_url": "https://github.com/mattpocock/skills",
+  "status": "draft",
+  "url": "https://github.com/mattpocock/skills",
+  "date": "2026-12-03",
+  "popularity": "stars:338181",
+  "summary": "这是一个GitHub仓库，由mattpocock创建，名为skills，内容为面向真正工程师的技能集合，直接来自作者的.agents目录。",
+  "highlights": [
+    "Skills for Real Engineers",
+    "Straight from my .agents directory"
+  ],
+  "score": 6,
+  "tags": [
+    "GitHub",
+    "技能",
+    "工程师",
+    "agents"
+  ]
+}

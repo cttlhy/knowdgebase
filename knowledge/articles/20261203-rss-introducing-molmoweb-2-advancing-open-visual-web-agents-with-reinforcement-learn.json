@@ -1,0 +1,24 @@
+{
+  "id": "rss-02202615-016",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+  "popularity": "",
+  "summary": "MolmoWeb 2 是 AllenAI 推出的开源视觉网页智能体，通过强化学习提升其在网页环境中的视觉理解与操作能力，旨在推动开放视觉网页智能体研究。",
+  "highlights": [
+    "提出 MolmoWeb 2 开源视觉网页智能体",
+    "采用强化学习方法提升智能体性能",
+    "推动开放视觉网页智能体研究"
+  ],
+  "score": 7,
+  "tags": [
+    "视觉网页智能体",
+    "强化学习",
+    "开源模型",
+    "AllenAI",
+    "Hugging Face"
+  ]
+}

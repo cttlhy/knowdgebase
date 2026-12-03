@@ -1,0 +1,350 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:487833",
+    "content": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "summary": "morluto/rea 是一个利用智能体对应用行为到原生二进制进行逆向工程的 GitHub 项目。",
+    "score": 7,
+    "tags": [
+      "逆向工程",
+      "智能体",
+      "二进制分析",
+      "GitHub项目"
+    ],
+    "highlights": [
+      "使用智能体进行逆向工程",
+      "覆盖从应用行为到原生二进制的范围"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:395604",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调真正执行任务的能力，并以龙虾作为品牌形象。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源",
+      "GitHub"
+    ],
+    "highlights": [
+      "真正执行任务的 AI",
+      "支持任意操作系统和平台",
+      "龙虾风格品牌"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:338181",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "这是一个GitHub仓库，由mattpocock创建，名为skills，内容为面向真正工程师的技能集合，直接来自作者的.agents目录。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "技能",
+      "工程师",
+      "agents"
+    ],
+    "highlights": [
+      "Skills for Real Engineers",
+      "Straight from my .agents directory"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:331786",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个代理技能框架与软件开发方法论，旨在提供可实际运作的解决方案。",
+    "score": 7,
+    "tags": [
+      "agentic skills",
+      "software development",
+      "framework",
+      "methodology"
+    ],
+    "highlights": [
+      "代理技能框架",
+      "软件开发方法论",
+      "强调实际有效性"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:315534",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编程代理的性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、直觉、记忆、安全和研究优先的开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编程代理",
+      "性能优化",
+      "开发者工具",
+      "Claude Code",
+      "开源项目"
+    ],
+    "highlights": [
+      "代理框架性能优化系统",
+      "支持 Claude Code、Codex、Opencode、Cursor 等多种工具",
+      "涵盖技能、直觉、记忆、安全与研究优先开发"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:267919",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，定位为随用户成长的智能体（agent），强调可扩展性与持续演进能力。",
+    "score": 6,
+    "tags": [
+      "agent",
+      "AI",
+      "NousResearch",
+      "GitHub",
+      "开源"
+    ],
+    "highlights": [
+      "随用户成长的智能体",
+      "NousResearch 出品",
+      "GitHub 开源项目"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:238169",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM 编码",
+      "提示工程",
+      "Andrej Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:230781",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码智能体项目，托管于 GitHub，提供自动化编码辅助能力。",
+    "score": 6,
+    "tags": [
+      "开源",
+      "编码智能体",
+      "AI编程",
+      "GitHub"
+    ],
+    "highlights": [
+      "开源编码智能体",
+      "GitHub 托管"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:215787",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是面向 AI 智能体的知识基础设施，可将智能体连接到网络以及名为 Alexandria 的综合知识库，从而提升智能体的能力。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "AI智能体",
+      "网络连接",
+      "知识库",
+      "Firecrawl"
+    ],
+    "highlights": [
+      "为智能体提供知识基础设施",
+      "连接智能体与网络",
+      "接入 Alexandria 综合知识库"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-03",
+    "popularity": "stars:212946",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码的工作流自动化平台，具备原生 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "可视化编程",
+      "集成平台"
+    ],
+    "highlights": [
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Wed, 02 Dec 2026 12:31:50 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "Amber Eye is a Slay the Spire engine designed to approach top-level play, discussed on Lobsters.",
+    "score": 6,
+    "tags": [
+      "Slay the Spire",
+      "game AI",
+      "engine",
+      "Lobsters"
+    ],
+    "highlights": [
+      "Slay the Spire engine",
+      "approaching top-level play",
+      "Lobsters discussion"
+    ]
+  },
+  {
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "url": "https://arxiv.org/abs/1809.10756",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Mon, 30 Nov 2026 12:47:51 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtjgym/introduction_probabilistic\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该条目指向 arXiv 论文《An Introduction to Probabilistic Programming》（2021），并附有 Lobsters 讨论链接，但未提供论文摘要或正文内容。",
+    "score": 5,
+    "tags": [
+      "probabilistic programming",
+      "arXiv",
+      "Lobsters",
+      "paper"
+    ],
+    "highlights": [
+      "标题为 An Introduction to Probabilistic Programming (2021)",
+      "链接指向 arXiv 摘要页 1809.10756",
+      "内容仅包含 Lobsters 评论链接，缺少论文细节"
+    ]
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "summary": "OpenAI Economic Research examines the growing business use of frontier reasoning models and how usage varies across roles and capabilities.",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "frontier intelligence",
+      "economic research",
+      "business adoption",
+      "reasoning models"
+    ],
+    "highlights": [
+      "Business use of frontier reasoning models is growing",
+      "Usage varies across roles and capabilities"
+    ]
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "popularity": "",
+    "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "summary": "Leave a Nest 的 CIO George Yoshida 在研讨会前一天通过他的 dot 发现了一张过时的幻灯片，并分享了 dot 如何帮助他处理 Slack 中的 IT 请求。",
+    "score": 6,
+    "tags": [
+      "Leave a Nest",
+      "CIO",
+      "dot",
+      "Slack",
+      "IT 请求",
+      "客户故事"
+    ],
+    "highlights": [
+      "George Yoshida 是 Leave a Nest 的 CIO",
+      "他的 dot 在研讨会前一天发现了一张过时的幻灯片",
+      "dot 还帮助他处理 Slack 中的 IT 请求"
+    ]
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Thu, 03 Dec 2026 05:01:31 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "VisionPsy2 探索将视觉语言模型（VLM）压缩到 10 亿参数以下，以适配端侧设备部署，在模型规模与多模态能力之间寻求平衡。",
+    "score": 7,
+    "tags": [
+      "VLM",
+      "端侧AI",
+      "小模型",
+      "多模态",
+      "模型压缩"
+    ],
+    "highlights": [
+      "面向端侧设备的亚10亿参数VLM",
+      "在极小规模下保持视觉语言能力",
+      "推动端侧多模态模型前沿"
+    ]
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "MolmoWeb 2 是 AllenAI 推出的开源视觉网页智能体，通过强化学习提升其在网页环境中的视觉理解与操作能力，旨在推动开放视觉网页智能体研究。",
+    "score": 7,
+    "tags": [
+      "视觉网页智能体",
+      "强化学习",
+      "开源模型",
+      "AllenAI",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "提出 MolmoWeb 2 开源视觉网页智能体",
+      "采用强化学习方法提升智能体性能",
+      "推动开放视觉网页智能体研究"
+    ]
+  }
+]

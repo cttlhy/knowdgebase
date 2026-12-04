@@ -1,0 +1,28 @@
+{
+  "id": "rss-04202600-018",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/qwen4",
+  "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+  "popularity": "",
+  "summary": "该博客宣布Qwen 4模型，强调其前沿智能和端侧部署能力。",
+  "highlights": [
+    "Qwen 4发布",
+    "前沿智能",
+    "端侧运行"
+  ],
+  "score": 8,
+  "tags": [
+    "Qwen",
+    "端侧AI",
+    "大语言模型",
+    "Hugging Face"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261204"
+  }
+}

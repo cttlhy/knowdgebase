@@ -1,0 +1,24 @@
+{
+  "id": "rss-03202613-014",
+  "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+  "source": "rss",
+  "source_url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+  "status": "draft",
+  "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+  "date": "Thu, 03 Dec 2026 13:21:28 -0600",
+  "popularity": "",
+  "summary": "Ephyra 是 Datadog 推出的基于属性的测试库，利用智能体（agentic）方法自动发现传统测试遗漏的缺陷。",
+  "highlights": [
+    "智能体驱动的基于属性测试",
+    "旨在发现传统测试遗漏的缺陷",
+    "由 Datadog 发布"
+  ],
+  "score": 7,
+  "tags": [
+    "property-based testing",
+    "agentic testing",
+    "software testing",
+    "Datadog",
+    "bug detection"
+  ]
+}

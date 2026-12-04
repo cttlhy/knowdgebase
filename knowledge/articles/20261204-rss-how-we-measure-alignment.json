@@ -1,0 +1,23 @@
+{
+  "id": "rss-03202612-016",
+  "title": "How we measure alignment",
+  "source": "rss",
+  "source_url": "https://openai.com/index/how-we-measure-alignment",
+  "status": "draft",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+  "popularity": "",
+  "summary": "OpenAI explains its approach to measuring alignment through static evals, monitoring during training and deployment, and adversarial auditing, discussing what each method can reveal and its limitations.",
+  "highlights": [
+    "Measures alignment via static evals, training/deployment monitoring, and adversarial auditing",
+    "Explains what each approach can reveal and where it falls short"
+  ],
+  "score": 7,
+  "tags": [
+    "alignment",
+    "evaluation",
+    "AI safety",
+    "monitoring",
+    "adversarial auditing"
+  ]
+}

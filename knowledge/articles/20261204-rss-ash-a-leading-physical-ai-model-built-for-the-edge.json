@@ -1,0 +1,24 @@
+{
+  "id": "rss-04202615-017",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+  "popularity": "",
+  "summary": "Ash 是 Multiverse Computing 推出的面向边缘设备的紧凑型物理 AI 模型，专为机器人等边缘场景设计，强调在资源受限环境下实现物理智能。",
+  "highlights": [
+    "面向边缘设备的物理 AI 模型",
+    "紧凑型设计适合资源受限环境",
+    "由 Multiverse Computing 发布"
+  ],
+  "score": 7,
+  "tags": [
+    "Physical AI",
+    "边缘计算",
+    "机器人",
+    "紧凑模型",
+    "Hugging Face"
+  ]
+}

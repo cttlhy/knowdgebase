@@ -1,0 +1,404 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:489299",
+    "content": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "summary": "morluto/rea 是一个利用智能体对任意对象进行逆向工程的工具，覆盖从应用行为到原生二进制文件的分析。",
+    "score": 7,
+    "tags": [
+      "逆向工程",
+      "智能体",
+      "二进制分析",
+      "应用行为",
+      "GitHub"
+    ],
+    "highlights": [
+      "使用智能体进行逆向工程",
+      "覆盖从应用行为到原生二进制文件",
+      "适用于多种逆向分析场景"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:395639",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调其能真正执行任务，并以“龙虾方式”作为品牌特色。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "GitHub"
+    ],
+    "highlights": [
+      "跨操作系统和平台",
+      "强调真正执行任务的 AI",
+      "品牌化表达：The lobster way"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:339237",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "Matt Pocock 的 GitHub 仓库，分享其 .agents 目录中的实用技能，面向真正的工程师。",
+    "score": 7,
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "技能库",
+      "开发者工具"
+    ],
+    "highlights": [
+      "来自 .agents 目录的实用技能",
+      "面向真正的工程师"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:332683",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个代理技能框架与软件开发方法论，旨在提供可实际运作的解决方案。",
+    "score": 7,
+    "tags": [
+      "agentic skills",
+      "software development",
+      "framework",
+      "methodology",
+      "GitHub"
+    ],
+    "highlights": [
+      "代理技能框架",
+      "软件开发方法论",
+      "强调实际可用性"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:316397",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编码代理的性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、本能、记忆、安全与研究优先开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编码代理",
+      "性能优化",
+      "开发工具",
+      "Claude Code",
+      "Cursor"
+    ],
+    "highlights": [
+      "代理性能优化系统",
+      "支持多种 AI 编码工具",
+      "包含技能、记忆与安全模块",
+      "强调研究优先的开发方式"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:268281",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 上的智能体项目，口号为 'The agent that grows with you'，强调可随用户成长的自适应智能体。",
+    "score": 6,
+    "tags": [
+      "AI Agent",
+      "NousResearch",
+      "GitHub",
+      "自适应智能体"
+    ],
+    "highlights": [
+      "口号：The agent that grows with you",
+      "由 NousResearch 发布",
+      "托管于 GitHub"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:238481",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM编码",
+      "提示工程",
+      "Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:231025",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码代理项目，托管于 GitHub，提供自动化编码辅助能力。",
+    "score": 6,
+    "tags": [
+      "开源",
+      "编码代理",
+      "AI编程",
+      "GitHub"
+    ],
+    "highlights": [
+      "开源编码代理",
+      "GitHub 托管"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:216764",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是面向 AI 智能体的知识基础设施，可将智能体连接到网络以及名为 Alexandria 的综合性知识库，从而提升智能体的能力。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "AI智能体",
+      "网络连接",
+      "知识库",
+      "Firecrawl"
+    ],
+    "highlights": [
+      "为智能体提供知识基础设施",
+      "连接智能体与网络",
+      "接入 Alexandria 综合知识库"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-04",
+    "popularity": "stars:213110",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码的工作流自动化平台，具备原生 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "可视化编程",
+      "集成平台"
+    ],
+    "highlights": [
+      "公平代码工作流自动化平台",
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Fri, 04 Dec 2026 13:35:38 +0000",
+    "popularity": "",
+    "content": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 331 # Comments: 157",
+    "summary": "A Reddit post describes how Google Cloud Platform sent a user to collections over a $76K bill after a 20-minute Vertex AI alert fired 10 hours late. The post gained 331 points and 157 comments on Hacker News.",
+    "score": 7,
+    "tags": [
+      "Google Cloud Platform",
+      "Vertex AI",
+      "billing",
+      "collections",
+      "cloud alerts",
+      "Hacker News"
+    ],
+    "highlights": [
+      "GCP sent user to collections over $76K bill",
+      "20-minute AI alert fired 10 hours late",
+      "Reddit post gained 331 points and 157 comments on Hacker News"
+    ]
+  },
+  {
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Fri, 04 Dec 2026 00:55:48 +0000",
+    "popularity": "",
+    "content": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 773 # Comments: 402",
+    "summary": "一位拥有23年硬件工程经验的产品设计工程师离开大厂，独自使用编码智能体（LLM）构建第一性原理工程物理引擎。LLM负责构建符号残差方程，独立确定性求解器负责数学计算和目标搜索。在1000多次会话、约30万行代码和接近产品规模75%的测试套件中，最令人惊讶的是第2周：更新的前沿模型淘汰了他5个月、89步的无状态流水线的大部分，使他重构为15步并删除约10万行代码，同时让引擎在新领域更强。",
+    "score": 8,
+    "tags": [
+      "AI辅助开发",
+      "物理引擎",
+      "LLM",
+      "软件工程",
+      "创业",
+      "大厂离职",
+      "编码智能体"
+    ],
+    "highlights": [
+      "23年硬件工程师离开大厂，独自用AI构建物理引擎",
+      "LLM构建符号残差方程，独立确定性求解器处理数学",
+      "1000+会话、30万行代码、测试套件达产品75%规模",
+      "第2周前沿模型淘汰5个月89步流水线，重构为15步并删除10万行代码",
+      "引擎在新领域变得更强"
+    ]
+  },
+  {
+    "title": "The Riemann Hypothesis for humans",
+    "url": "https://arxiv.org/html/2612.03144v1",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Thu, 03 Dec 2026 13:45:25 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该页面是一个指向 arXiv 论文《The Riemann Hypothesis for humans》的链接，附带 Lobsters 评论链接，内容本身未提供论文摘要或正文。",
+    "score": 3,
+    "tags": [
+      "Riemann Hypothesis",
+      "mathematics",
+      "arXiv",
+      "Lobsters"
+    ],
+    "highlights": [
+      "标题为 The Riemann Hypothesis for humans",
+      "链接指向 arXiv HTML 页面",
+      "附带 Lobsters 评论链接"
+    ]
+  },
+  {
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Thu, 03 Dec 2026 13:21:28 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "Ephyra 是 Datadog 推出的基于属性的测试库，利用智能体（agentic）方法自动发现传统测试遗漏的缺陷。",
+    "score": 7,
+    "tags": [
+      "property-based testing",
+      "agentic testing",
+      "software testing",
+      "Datadog",
+      "bug detection"
+    ],
+    "highlights": [
+      "智能体驱动的基于属性测试",
+      "旨在发现传统测试遗漏的缺陷",
+      "由 Datadog 发布"
+    ]
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "popularity": "",
+    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "summary": "OpenAI 宣布扩大对加州公务员的 AI 访问，符合条件的加州州和地方机构可免费获得 ChatGPT Enterprise 平台使用权限，并按使用量享受五折优惠。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "ChatGPT Enterprise",
+      "加州政府",
+      "AI 可及性",
+      "公共服务"
+    ],
+    "highlights": [
+      "符合条件的加州州和地方机构可免费使用 ChatGPT Enterprise 平台",
+      "使用量享受五折优惠",
+      "面向加州公务员扩大 AI 访问"
+    ]
+  },
+  {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "popularity": "",
+    "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "summary": "OpenAI explains its approach to measuring alignment through static evals, monitoring during training and deployment, and adversarial auditing, discussing what each method can reveal and its limitations.",
+    "score": 7,
+    "tags": [
+      "alignment",
+      "evaluation",
+      "AI safety",
+      "monitoring",
+      "adversarial auditing"
+    ],
+    "highlights": [
+      "Measures alignment via static evals, training/deployment monitoring, and adversarial auditing",
+      "Explains what each approach can reveal and where it falls short"
+    ]
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "Ash 是 Multiverse Computing 推出的面向边缘设备的紧凑型物理 AI 模型，专为机器人等边缘场景设计，强调在资源受限环境下实现物理智能。",
+    "score": 7,
+    "tags": [
+      "Physical AI",
+      "边缘计算",
+      "机器人",
+      "紧凑模型",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "面向边缘设备的物理 AI 模型",
+      "紧凑型设计适合资源受限环境",
+      "由 Multiverse Computing 发布"
+    ]
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客宣布Qwen 4模型，强调其前沿智能和端侧部署能力。",
+    "score": 8,
+    "tags": [
+      "Qwen",
+      "端侧AI",
+      "大语言模型",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "Qwen 4发布",
+      "前沿智能",
+      "端侧运行"
+    ]
+  }
+]

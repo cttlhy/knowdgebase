@@ -1,0 +1,33 @@
+{
+  "id": "rss-04202600-012",
+  "title": "I quit big tech to build with AI",
+  "source": "rss",
+  "source_url": "https://drawsolve.com/blog/building-with-ai",
+  "status": "draft",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "date": "Fri, 04 Dec 2026 00:55:48 +0000",
+  "popularity": "",
+  "summary": "一位拥有23年硬件工程经验的产品设计工程师离开大厂，独自使用编码智能体（LLM）构建第一性原理工程物理引擎。LLM负责构建符号残差方程，独立确定性求解器负责数学计算和目标搜索。在1000多次会话、约30万行代码和接近产品规模75%的测试套件中，最令人惊讶的是第2周：更新的前沿模型淘汰了他5个月、89步的无状态流水线的大部分，使他重构为15步并删除约10万行代码，同时让引擎在新领域更强。",
+  "highlights": [
+    "23年硬件工程师离开大厂，独自用AI构建物理引擎",
+    "LLM构建符号残差方程，独立确定性求解器处理数学",
+    "1000+会话、30万行代码、测试套件达产品75%规模",
+    "第2周前沿模型淘汰5个月89步流水线，重构为15步并删除10万行代码",
+    "引擎在新领域变得更强"
+  ],
+  "score": 8,
+  "tags": [
+    "AI辅助开发",
+    "物理引擎",
+    "LLM",
+    "软件工程",
+    "创业",
+    "大厂离职",
+    "编码智能体"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261204"
+  }
+}

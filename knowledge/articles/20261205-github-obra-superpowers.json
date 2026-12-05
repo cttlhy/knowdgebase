@@ -1,0 +1,28 @@
+{
+  "id": "github-20261205-004",
+  "title": "obra/superpowers",
+  "source": "github",
+  "source_url": "https://github.com/obra/superpowers",
+  "status": "draft",
+  "url": "https://github.com/obra/superpowers",
+  "date": "2026-12-05",
+  "popularity": "stars:333170",
+  "summary": "obra/superpowers 是一个代理技能框架与软件开发方法论，强调实用有效。",
+  "highlights": [
+    "代理技能框架",
+    "软件开发方法论",
+    "实用有效"
+  ],
+  "score": 7,
+  "tags": [
+    "agentic skills",
+    "software development",
+    "framework",
+    "methodology"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261205"
+  }
+}

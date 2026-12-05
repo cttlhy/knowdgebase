@@ -1,0 +1,23 @@
+{
+  "id": "rss-04202615-015",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+  "popularity": "",
+  "summary": "Ash is a compact Physical AI model designed for edge deployment, introduced via a Hugging Face blog post by Multiverse Computing. The content is minimal, providing only the title and link without detailed technical information.",
+  "highlights": [
+    "Ash is a leading Physical AI model built for the edge",
+    "Published on Hugging Face blog by Multiverse Computing"
+  ],
+  "score": 3,
+  "tags": [
+    "Physical AI",
+    "edge computing",
+    "robotics",
+    "compact model",
+    "Hugging Face"
+  ]
+}

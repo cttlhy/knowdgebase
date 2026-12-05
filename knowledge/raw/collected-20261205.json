@@ -1,0 +1,354 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:490248",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个 GitHub 项目，定位为逆向工程工具，宣称可以逆向任何事物，从应用行为到原生二进制文件，并鼓励重新构想一切。项目提供 Discord 社区链接。",
+    "score": 5,
+    "tags": [
+      "reverse-engineering",
+      "binary-analysis",
+      "app-behavior",
+      "GitHub",
+      "tool"
+    ],
+    "highlights": [
+      "Reverse engineer anything",
+      "从应用行为到原生二进制文件",
+      "Discord 社区支持"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:395681",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调实际执行能力，以龙虾为品牌形象。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "GitHub"
+    ],
+    "highlights": [
+      "跨操作系统和平台",
+      "强调实际执行能力",
+      "龙虾品牌形象"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:340214",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "Matt Pocock 的 GitHub 仓库，分享其 .agents 目录中面向真实工程师的实用技能。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "技能库",
+      "开发者工具"
+    ],
+    "highlights": [
+      "来自 .agents 目录的实用技能",
+      "面向真实工程师"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:333170",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个代理技能框架与软件开发方法论，强调实用有效。",
+    "score": 7,
+    "tags": [
+      "agentic skills",
+      "software development",
+      "framework",
+      "methodology"
+    ],
+    "highlights": [
+      "代理技能框架",
+      "软件开发方法论",
+      "实用有效"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:316943",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编码代理的性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、本能、记忆、安全与研究优先开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编码代理",
+      "性能优化",
+      "开发者工具",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "记忆系统",
+      "安全"
+    ],
+    "highlights": [
+      "代理性能优化系统",
+      "支持 Claude Code、Codex、Opencode、Cursor 等",
+      "涵盖技能、本能、记忆、安全与研究优先开发"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:268503",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，定位为随用户成长的智能体（agent），强调可扩展性和持续学习能力。",
+    "score": 6,
+    "tags": [
+      "AI agent",
+      "NousResearch",
+      "GitHub",
+      "开源项目"
+    ],
+    "highlights": [
+      "随用户成长的智能体",
+      "来自 NousResearch 的 agent 项目"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:238712",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM编码",
+      "提示工程",
+      "Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察",
+      "单个 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "聚焦于规避 LLM 编码中的常见问题"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:231217",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码代理项目，托管于 GitHub，旨在提供自动化编码辅助能力。",
+    "score": 6,
+    "tags": [
+      "开源",
+      "编码代理",
+      "GitHub",
+      "AI编程"
+    ],
+    "highlights": [
+      "开源编码代理",
+      "GitHub 托管"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:217107",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是面向 AI 智能体的知识基础设施，可将智能体连接到网络以及名为 Alexandria 的综合知识库，从而提升智能体的知识能力。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "AI智能体",
+      "网页抓取",
+      "知识库",
+      "开发者工具"
+    ],
+    "highlights": [
+      "为智能体提供知识基础设施",
+      "连接智能体与网络",
+      "接入 Alexandria 综合知识库"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-05",
+    "popularity": "stars:213184",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码的工作流自动化平台，具备原生 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "集成",
+      "可视化编程",
+      "自托管"
+    ],
+    "highlights": [
+      "公平代码工作流自动化平台",
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "The Riemann Hypothesis for humans",
+    "url": "https://arxiv.org/html/2612.03144v1",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Thu, 03 Dec 2026 13:45:25 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该页面是 Lobste.rs 上关于 arXiv 论文《The Riemann Hypothesis for humans》的评论链接，内容本身仅包含指向讨论页的链接，未提供论文摘要或实质信息。",
+    "score": 3,
+    "tags": [
+      "Riemann Hypothesis",
+      "arXiv",
+      "Lobste.rs",
+      "数学",
+      "链接聚合"
+    ],
+    "highlights": [
+      "标题指向一篇面向普通读者的黎曼猜想论文",
+      "内容仅为 Lobste.rs 评论链接，无实质摘要"
+    ]
+  },
+  {
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Thu, 03 Dec 2026 13:21:28 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "Datadog 发布 Ephyra，一个结合智能体与基于属性测试的新库，旨在发现传统测试遗漏的缺陷。",
+    "score": 7,
+    "tags": [
+      "property-based testing",
+      "agentic testing",
+      "Datadog",
+      "software testing",
+      "bug detection"
+    ],
+    "highlights": [
+      "Ephyra 将智能体能力与基于属性的测试相结合",
+      "目标是发现常规测试遗漏的缺陷",
+      "由 Datadog 发布"
+    ]
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "popularity": "",
+    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "summary": "OpenAI 宣布扩大对加州公务员的 AI 访问，符合条件的加州州和地方机构可免费获得 ChatGPT Enterprise 平台使用权限（免月度平台费），并享受使用费五折优惠，同时提供了申请报价的方式。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "ChatGPT Enterprise",
+      "加州政府",
+      "公共服务",
+      "AI 可及性",
+      "定价优惠"
+    ],
+    "highlights": [
+      "符合条件的加州州和地方机构可免月度平台费使用 ChatGPT Enterprise",
+      "使用费享受 50% 折扣",
+      "提供申请报价的途径"
+    ]
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more, completing 3 months of work in 2 days.",
+    "score": 7,
+    "tags": [
+      "Codex",
+      "AI platform",
+      "Sierra",
+      "productivity",
+      "customer story"
+    ],
+    "highlights": [
+      "Sierra completed 3 months of work in 2 days with Codex",
+      "Codex used to build and scale an internal AI platform",
+      "Platform helps employees find answers, prepare for meetings, and ship code"
+    ]
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "Ash is a compact Physical AI model designed for edge deployment, introduced via a Hugging Face blog post by Multiverse Computing. The content is minimal, providing only the title and link without detailed technical information.",
+    "score": 3,
+    "tags": [
+      "Physical AI",
+      "edge computing",
+      "robotics",
+      "compact model",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "Ash is a leading Physical AI model built for the edge",
+      "Published on Hugging Face blog by Multiverse Computing"
+    ]
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客宣布了Qwen 4的发布，强调其设备端的前沿智能能力。",
+    "score": 7,
+    "tags": [
+      "Qwen",
+      "设备端AI",
+      "模型发布"
+    ],
+    "highlights": [
+      "Qwen 4发布",
+      "设备端智能"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "id": "github-20261208-001",
+  "title": "morluto/rea",
+  "source": "github",
+  "source_url": "https://github.com/morluto/rea",
+  "status": "draft",
+  "url": "https://github.com/morluto/rea",
+  "date": "2026-12-08",
+  "popularity": "stars:493561",
+  "summary": "morluto/rea 是一个 GitHub 项目，定位为逆向工程工具，宣称可对任何事物进行逆向工程与重新构想，范围从应用行为到原生二进制文件，并提供 Discord 社区入口。",
+  "highlights": [
+    "Reverse engineer anything, Reimagine everything",
+    "RE anything from app behavior down to native binaries",
+    "Discord community: https://discord.gg/reatools"
+  ],
+  "score": 5,
+  "tags": [
+    "reverse-engineering",
+    "binary-analysis",
+    "GitHub",
+    "tool"
+  ]
+}

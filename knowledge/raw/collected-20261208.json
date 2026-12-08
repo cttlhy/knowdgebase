@@ -1,0 +1,354 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:493561",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个 GitHub 项目，定位为逆向工程工具，宣称可对任何事物进行逆向工程与重新构想，范围从应用行为到原生二进制文件，并提供 Discord 社区入口。",
+    "score": 5,
+    "tags": [
+      "reverse-engineering",
+      "binary-analysis",
+      "GitHub",
+      "tool"
+    ],
+    "highlights": [
+      "Reverse engineer anything, Reimagine everything",
+      "RE anything from app behavior down to native binaries",
+      "Discord community: https://discord.gg/reatools"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:395863",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调实际执行能力，以龙虾为品牌形象。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "GitHub"
+    ],
+    "highlights": [
+      "跨操作系统和平台",
+      "强调实际执行能力",
+      "龙虾品牌形象"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:342790",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "Matt Pocock 的 GitHub 仓库 'skills'，提供面向真正工程师的技能集合，内容直接来自其 .agents 目录。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "技能集合",
+      "开发者工具"
+    ],
+    "highlights": [
+      "面向真正工程师的技能",
+      "直接来自 .agents 目录"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:334955",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个代理技能框架与软件开发方法论，强调实用有效。",
+    "score": 7,
+    "tags": [
+      "agentic skills",
+      "software development",
+      "methodology",
+      "framework"
+    ],
+    "highlights": [
+      "代理技能框架",
+      "软件开发方法论",
+      "实用有效"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:319395",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编码代理的性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、本能、记忆、安全和研究优先的开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编码代理",
+      "性能优化",
+      "开发工具",
+      "Claude Code",
+      "Cursor"
+    ],
+    "highlights": [
+      "代理性能优化系统",
+      "支持多种 AI 编码工具",
+      "包含技能、记忆与安全模块",
+      "研究优先的开发理念"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:269278",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，定位为随用户成长的智能体框架。",
+    "score": 6,
+    "tags": [
+      "AI Agent",
+      "GitHub",
+      "NousResearch",
+      "开源项目"
+    ],
+    "highlights": [
+      "项目名称为 hermes-agent",
+      "由 NousResearch 发布",
+      "核心理念是随用户成长"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:239453",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM编码",
+      "提示工程",
+      "Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:231835",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码代理项目，托管于 GitHub。",
+    "score": 5,
+    "tags": [
+      "开源",
+      "编码代理",
+      "GitHub",
+      "AI工具"
+    ],
+    "highlights": [
+      "开源编码代理"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:218329",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是一个知识基础设施项目，旨在让 AI 智能体更智能。它通过连接智能体与网络以及名为 Alexandria 的综合知识库，为智能体提供外部知识支持。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "AI智能体",
+      "网络爬虫",
+      "知识库",
+      "开源项目"
+    ],
+    "highlights": [
+      "为智能体提供网络连接能力",
+      "集成 Alexandria 综合知识库",
+      "定位为知识基础设施"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-08",
+    "popularity": "stars:213526",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码工作流自动化平台，具备原生 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "集成",
+      "可视化编程"
+    ],
+    "highlights": [
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Mon, 07 Dec 2026 18:14:13 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "Vitalik Buterin 的文章探讨 AI 辅助数学研究的实际体验，以近期发现的次 n log n 乘法算法为案例，分析 AI 在数学发现中的角色与工作方式。",
+    "score": 7,
+    "tags": [
+      "AI数学",
+      "乘法算法",
+      "Vitalik Buterin",
+      "算法研究",
+      "AI辅助发现"
+    ],
+    "highlights": [
+      "以次 n log n 乘法算法为具体案例",
+      "讨论 AI 数学研究的实际样貌",
+      "来自 Vitalik Buterin 的博客"
+    ]
+  },
+  {
+    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+    "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Mon, 07 Dec 2026 18:11:48 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;Abstract:&lt;/p&gt; &lt;blockquote&gt; &lt;p&gt;To discover what deep learning is missing, let’s see how far we can go with deep learning missing.&lt;/p&gt; &lt;/blockquote&gt; &lt;blockquote&gt; &lt;p&gt;We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Global Workspace Theory and 3 universal principles from Cognitive Science: understanding is compression, problem-solving is search, intuition is pattern-matching. [...]&lt;/p&gt; &lt;/blockquote&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/biy6xo/understanding_is_compression_problem\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该论文提出ALEXNOT，一个纯符号AI的极简实验，不使用神经网络，旨在挑战ARC-AGI流体推理测试。AlexNot是一个离散程序归纳器，受全局工作空间理论和认知科学三原则启发：理解即压缩、问题解决即搜索、直觉即模式匹配。",
+    "score": 7,
+    "tags": [
+      "符号AI",
+      "程序归纳",
+      "ARC-AGI",
+      "认知科学",
+      "全局工作空间理论",
+      "深度学习"
+    ],
+    "highlights": [
+      "纯符号AI方法，不使用神经网络",
+      "受认知科学三原则启发：理解即压缩、问题解决即搜索、直觉即模式匹配",
+      "离散程序归纳器挑战ARC-AGI流体推理测试",
+      "基于全局工作空间理论"
+    ]
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "popularity": "",
+    "content": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "summary": "Perplexity 使用 GPT-6 Astra 和 GPT-6 Sol 帮助用户完成复杂任务，同时其工程师使用 Codex 和 Daybreak 构建软件。",
+    "score": 6,
+    "tags": [
+      "Perplexity",
+      "OpenAI",
+      "Codex",
+      "Daybreak",
+      "GPT-6",
+      "AI搜索",
+      "软件开发"
+    ],
+    "highlights": [
+      "Perplexity 用户通过 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务",
+      "Perplexity 工程师使用 Codex 和 Daybreak 构建软件"
+    ]
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Tue, 08 Dec 2026 05:00:00 GMT",
+    "popularity": "",
+    "content": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "summary": "Millennium expands access to ChatGPT and Codex under a multiyear agreement, with OpenAI engineers continuing to work with the investment firm's teams.",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "partnership",
+      "enterprise"
+    ],
+    "highlights": [
+      "Millennium expands access to ChatGPT and Codex under a multiyear agreement",
+      "OpenAI engineers will continue working with the investment firm's teams"
+    ]
+  },
+  {
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "Hugging Face Hub 宣布支持后量子 SSH，通过集成后量子密钥交换算法来抵御未来量子计算机对 SSH 连接的威胁，保障用户与平台间通信的长期安全性。",
+    "score": 7,
+    "tags": [
+      "后量子密码学",
+      "SSH",
+      "Hugging Face",
+      "网络安全",
+      "量子计算"
+    ],
+    "highlights": [
+      "Hugging Face Hub 支持后量子 SSH",
+      "集成后量子密钥交换算法",
+      "抵御量子计算机对 SSH 的威胁",
+      "保障长期通信安全"
+    ]
+  },
+  {
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "Hugging Face 发布博客宣布 Harness Adapters 现已面向所有用户开放，介绍该适配器方案如何简化模型评估与集成流程。",
+    "score": 7,
+    "tags": [
+      "Hugging Face",
+      "Harness Adapters",
+      "模型评估",
+      "适配器",
+      "AI工具"
+    ],
+    "highlights": [
+      "Harness Adapters 现已全面开放",
+      "简化模型评估与集成流程"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "id": "rss-09202617-016",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "date": "Wed, 09 Dec 2026 17:04:49 GMT",
+  "popularity": "",
+  "summary": "文章介绍 IBM Research 的 CUGA 框架，探讨智能体如何被唤醒、监听事件、采取行动并向用户反馈，强调事件驱动型智能体的设计与应用。",
+  "highlights": [
+    "CUGA 智能体可被唤醒并监听事件",
+    "支持行动执行与结果反馈",
+    "由 IBM Research 发布"
+  ],
+  "score": 7,
+  "tags": [
+    "AI Agents",
+    "IBM Research",
+    "事件驱动",
+    "智能体框架",
+    "Hugging Face"
+  ]
+}

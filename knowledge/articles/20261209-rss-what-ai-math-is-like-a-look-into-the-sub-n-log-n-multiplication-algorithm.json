@@ -1,0 +1,23 @@
+{
+  "id": "rss-07202618-012",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "source": "rss",
+  "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "status": "draft",
+  "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "date": "Mon, 07 Dec 2026 18:14:13 -0600",
+  "popularity": "",
+  "summary": "Vitalik Buterin 的文章探讨 AI 辅助数学研究，聚焦于亚 n log n 乘法算法，并附有 Lobsters 评论链接。",
+  "highlights": [
+    "讨论 AI 数学研究的实际样貌",
+    "涉及亚 n log n 乘法算法"
+  ],
+  "score": 6,
+  "tags": [
+    "AI",
+    "数学",
+    "算法",
+    "乘法",
+    "Vitalik Buterin"
+  ]
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:494666",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个 GitHub 项目，定位为逆向工程工具，宣称可以逆向任何事物，从应用行为到原生二进制文件，并提供 Discord 社区链接。",
+    "score": 5,
+    "tags": [
+      "逆向工程",
+      "GitHub",
+      "工具",
+      "二进制分析"
+    ],
+    "highlights": [
+      "Reverse engineer anything",
+      "从应用行为到原生二进制文件",
+      "提供 Discord 社区"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:395935",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调实际执行能力，以龙虾为品牌形象。",
+    "score": 5,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "GitHub"
+    ],
+    "highlights": [
+      "强调AI实际执行能力",
+      "支持任意操作系统和平台",
+      "以龙虾为品牌形象"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:343611",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "这是一个GitHub仓库，由mattpocock创建，名为skills，内容为面向真正工程师的技能集合，直接来自作者的.agents目录。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "技能",
+      "工程师",
+      "agents"
+    ],
+    "highlights": [
+      "面向真正工程师的技能",
+      "直接来自作者的.agents目录"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:335471",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个代理技能框架与软件开发方法论，宣称实用有效。",
+    "score": 6,
+    "tags": [
+      "agentic skills",
+      "software development",
+      "methodology",
+      "framework"
+    ],
+    "highlights": [
+      "代理技能框架",
+      "软件开发方法论"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:320208",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编码代理的性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、本能、记忆、安全和研究优先的开发能力。",
+    "score": 7,
+    "tags": [
+      "AI 编码代理",
+      "性能优化",
+      "开发工具",
+      "Claude Code",
+      "Cursor"
+    ],
+    "highlights": [
+      "代理性能优化系统",
+      "支持多种 AI 编码工具",
+      "涵盖技能、记忆与安全",
+      "研究优先的开发方式"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:269659",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 上的开源项目，定位为随用户成长的智能体（agent），强调可扩展性和持续学习能力。",
+    "score": 7,
+    "tags": [
+      "AI agent",
+      "开源项目",
+      "NousResearch",
+      "智能体",
+      "GitHub"
+    ],
+    "highlights": [
+      "随用户成长的智能体",
+      "由 NousResearch 发布",
+      "开源项目"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:239695",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM编码",
+      "提示工程",
+      "Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:232064",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码代理项目，托管于 GitHub。",
+    "score": 6,
+    "tags": [
+      "开源",
+      "编码代理",
+      "GitHub",
+      "AI编程"
+    ],
+    "highlights": [
+      "开源编码代理",
+      "GitHub 托管"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:218675",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是面向智能体的知识基础设施，将智能体连接到网络以及名为 Alexandria 的综合知识库，以提升智能体的能力。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "智能体",
+      "网络连接",
+      "知识库",
+      "Firecrawl"
+    ],
+    "highlights": [
+      "为智能体提供知识基础设施",
+      "连接智能体与网络",
+      "接入 Alexandria 综合知识库"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-09",
+    "popularity": "stars:213585",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码工作流自动化平台，具备原生 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "公平代码",
+      "集成平台",
+      "自托管"
+    ],
+    "highlights": [
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Tue, 08 Dec 2026 21:39:36 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "文章论证限制密码学研究中使用大语言模型（LLM）是不合理的，认为此类限制会阻碍科研进展。",
+    "score": 6,
+    "tags": [
+      "LLM",
+      "密码学",
+      "科研政策",
+      "AI使用限制"
+    ],
+    "highlights": [
+      "反对限制密码学研究使用LLM",
+      "讨论LLM在密码学研究中的价值"
+    ]
+  },
+  {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Mon, 07 Dec 2026 18:14:13 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "Vitalik Buterin 的文章探讨 AI 辅助数学研究，聚焦于亚 n log n 乘法算法，并附有 Lobsters 评论链接。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "数学",
+      "算法",
+      "乘法",
+      "Vitalik Buterin"
+    ],
+    "highlights": [
+      "讨论 AI 数学研究的实际样貌",
+      "涉及亚 n log n 乘法算法"
+    ]
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "popularity": "",
+    "content": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "summary": "OpenAI 与 Moonshot 合作，通过聊天内警告和临时账户暂停来加强 ChatGPT 的安全防护，以帮助预防与暴力相关的伤害。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "Moonshot",
+      "ChatGPT",
+      "安全防护",
+      "暴力预防"
+    ],
+    "highlights": [
+      "OpenAI 与 Moonshot 建立合作伙伴关系",
+      "引入聊天内警告机制",
+      "实施临时账户暂停措施",
+      "旨在预防与暴力相关的伤害"
+    ]
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "popularity": "",
+    "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "summary": "Mazda and OpenAI are exploring AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "score": 7,
+    "tags": [
+      "automotive design",
+      "AI agents",
+      "simulation",
+      "Mazda",
+      "OpenAI"
+    ],
+    "highlights": [
+      "Mazda and OpenAI explore AI agents for automotive design",
+      "Using simulations to test crash components",
+      "Improve aerodynamics",
+      "Inform future research"
+    ]
+  },
+  {
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Wed, 09 Dec 2026 19:14:53 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "文章介绍了在联想ThinkStation PGX（搭载NVIDIA GB10）上使用小型语言模型进行24小时黑客松的成果，展示了快速原型开发的可能性。",
+    "score": 7,
+    "tags": [
+      "小型语言模型",
+      "NVIDIA GB10",
+      "联想ThinkStation",
+      "黑客松",
+      "原型开发"
+    ],
+    "highlights": [
+      "在联想ThinkStation PGX上使用小型语言模型",
+      "24小时黑客松项目展示",
+      "NVIDIA GB10硬件支持"
+    ]
+  },
+  {
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Wed, 09 Dec 2026 17:04:49 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "文章介绍 IBM Research 的 CUGA 框架，探讨智能体如何被唤醒、监听事件、采取行动并向用户反馈，强调事件驱动型智能体的设计与应用。",
+    "score": 7,
+    "tags": [
+      "AI Agents",
+      "IBM Research",
+      "事件驱动",
+      "智能体框架",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "CUGA 智能体可被唤醒并监听事件",
+      "支持行动执行与结果反馈",
+      "由 IBM Research 发布"
+    ]
+  }
+]

@@ -20,5 +20,10 @@
     "MLP融合",
     "算子优化",
     "深度学习"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261212"
+  }
 }

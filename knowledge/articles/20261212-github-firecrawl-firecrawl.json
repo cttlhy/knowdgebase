@@ -6,12 +6,12 @@
   "status": "draft",
   "url": "https://github.com/firecrawl/firecrawl",
   "date": "2026-12-12",
-  "popularity": "stars:219478",
-  "summary": "Firecrawl 是面向 AI 智能体的知识基础设施，将智能体连接到网络以及 Alexandria 知识库，从而提升智能体的能力。",
+  "popularity": "stars:219766",
+  "summary": "Firecrawl 是面向 AI 智能体的知识基础设施，可将智能体连接到网络以及名为 Alexandria 的综合知识库，从而提升智能体的能力。",
   "highlights": [
-    "为智能体提供知识基础设施",
-    "连接智能体与网络",
-    "接入 Alexandria 知识库"
+    "将智能体连接到网络",
+    "提供 Alexandria 综合知识库",
+    "旨在让智能体更智能"
   ],
   "score": 7,
   "tags": [

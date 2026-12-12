@@ -6,10 +6,10 @@
   "status": "draft",
   "url": "https://github.com/NousResearch/hermes-agent",
   "date": "2026-12-12",
-  "popularity": "stars:270708",
-  "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，定位为随用户成长的智能体（agent），强调可扩展与持续演进的能力。",
+  "popularity": "stars:271115",
+  "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，定位为随用户成长的智能体（agent），强调可扩展性和持续学习能力。",
   "highlights": [
-    "定位为随用户成长的智能体",
+    "随用户成长的智能体",
     "由 NousResearch 发布"
   ],
   "score": 6,
@@ -17,6 +17,6 @@
     "AI Agent",
     "GitHub",
     "NousResearch",
-    "开源项目"
+    "智能体"
   ]
 }

@@ -20,5 +20,10 @@
     "内容溯源",
     "AI治理",
     "OpenAI"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261212"
+  }
 }

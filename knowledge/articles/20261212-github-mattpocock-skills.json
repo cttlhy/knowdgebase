@@ -6,18 +6,18 @@
   "status": "draft",
   "url": "https://github.com/mattpocock/skills",
   "date": "2026-12-12",
-  "popularity": "stars:345069",
-  "summary": "mattpocock/skills 是一个 GitHub 仓库，提供面向真实工程师的技能集合，内容直接来自作者的 .agents 目录。",
+  "popularity": "stars:345624",
+  "summary": "Matt Pocock 的 GitHub 仓库，分享其 .agents 目录中的实用技能，面向真正的工程师。",
   "highlights": [
-    "面向真实工程师的技能集合",
-    "内容直接来自作者的 .agents 目录"
+    "来自 .agents 目录的实用技能",
+    "面向真正的工程师",
+    "由知名开发者 Matt Pocock 分享"
   ],
-  "score": 6,
+  "score": 7,
   "tags": [
     "GitHub",
-    "技能",
-    "工程师",
-    "AI代理",
-    "开发工具"
+    "AI Agents",
+    "工程技能",
+    "开发者工具"
   ]
 }

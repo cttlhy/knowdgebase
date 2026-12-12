@@ -6,18 +6,18 @@
   "status": "draft",
   "url": "https://github.com/openclaw/openclaw",
   "date": "2026-12-12",
-  "popularity": "stars:396025",
+  "popularity": "stars:396074",
   "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调实际执行能力，并以龙虾为品牌形象。",
   "highlights": [
-    "跨操作系统和平台",
-    "强调实际执行能力",
-    "龙虾品牌形象"
+    "强调 AI 真正执行任务的能力",
+    "支持任意操作系统和平台",
+    "以龙虾为品牌标识"
   ],
   "score": 6,
   "tags": [
     "AI",
     "跨平台",
-    "开源",
+    "开源项目",
     "GitHub"
   ]
 }

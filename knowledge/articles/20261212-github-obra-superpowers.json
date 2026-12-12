@@ -6,18 +6,18 @@
   "status": "draft",
   "url": "https://github.com/obra/superpowers",
   "date": "2026-12-12",
-  "popularity": "stars:336454",
-  "summary": "obra/superpowers 是一个在 GitHub 上发布的智能体技能框架与软件开发方法论，强调实用有效。",
+  "popularity": "stars:336872",
+  "summary": "obra/superpowers 是一个在 GitHub 上发布的代理技能框架与软件开发方法论，强调实用有效。",
   "highlights": [
-    "提供智能体技能框架",
-    "包含软件开发方法论",
-    "强调实用有效"
-  ],
-  "score": 7,
-  "tags": [
-    "智能体框架",
+    "代理技能框架",
     "软件开发方法论",
-    "GitHub项目",
-    "AI工具"
+    "实用有效"
+  ],
+  "score": 6,
+  "tags": [
+    "agentic skills",
+    "软件开发方法论",
+    "GitHub",
+    "框架"
   ]
 }

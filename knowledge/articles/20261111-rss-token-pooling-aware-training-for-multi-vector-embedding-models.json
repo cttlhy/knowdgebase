@@ -20,5 +20,10 @@
     "模型训练",
     "嵌入模型",
     "效率优化"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261212"
+  }
 }

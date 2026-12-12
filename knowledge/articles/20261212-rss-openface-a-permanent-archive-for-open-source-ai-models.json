@@ -1,0 +1,28 @@
+{
+  "id": "rss-11202608-011",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "source": "rss",
+  "source_url": "https://openface.co/",
+  "status": "draft",
+  "url": "https://openface.co/",
+  "date": "Fri, 11 Dec 2026 08:57:01 +0000",
+  "popularity": "",
+  "summary": "OpenFace 是一个为开源 AI 模型提供永久存档的项目，在 Hacker News 上获得 863 分和 177 条评论。",
+  "highlights": [
+    "为开源 AI 模型提供永久存档",
+    "Hacker News 热度 863 分",
+    "177 条评论"
+  ],
+  "score": 8,
+  "tags": [
+    "AI",
+    "开源",
+    "模型存档",
+    "Hacker News"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261212"
+  }
+}

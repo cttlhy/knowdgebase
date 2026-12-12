@@ -20,5 +20,10 @@
     "MLP",
     "算子融合",
     "优化"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261212"
+  }
 }

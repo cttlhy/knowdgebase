@@ -1,0 +1,22 @@
+{
+  "id": "github-20261212-001",
+  "title": "morluto/rea",
+  "source": "github",
+  "source_url": "https://github.com/morluto/rea",
+  "status": "draft",
+  "url": "https://github.com/morluto/rea",
+  "date": "2026-12-12",
+  "popularity": "stars:496688",
+  "summary": "morluto/rea 是一个 GitHub 项目，定位为逆向工程工具，支持从应用行为到原生二进制文件的分析与重新构想，并提供 Discord 社区支持。",
+  "highlights": [
+    "支持从应用行为到原生二进制的逆向工程",
+    "提供 Discord 社区支持"
+  ],
+  "score": 6,
+  "tags": [
+    "逆向工程",
+    "GitHub",
+    "工具",
+    "二进制分析"
+  ]
+}

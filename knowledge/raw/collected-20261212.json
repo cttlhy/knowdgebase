@@ -1,0 +1,391 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:496688",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个 GitHub 项目，定位为逆向工程工具，支持从应用行为到原生二进制文件的分析与重新构想，并提供 Discord 社区支持。",
+    "score": 6,
+    "tags": [
+      "逆向工程",
+      "GitHub",
+      "工具",
+      "二进制分析"
+    ],
+    "highlights": [
+      "支持从应用行为到原生二进制的逆向工程",
+      "提供 Discord 社区支持"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:396025",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统和平台的 AI 项目，强调实际执行能力，并以龙虾为品牌形象。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源",
+      "GitHub"
+    ],
+    "highlights": [
+      "跨操作系统和平台",
+      "强调实际执行能力",
+      "龙虾品牌形象"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:345069",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "mattpocock/skills 是一个 GitHub 仓库，提供面向真实工程师的技能集合，内容直接来自作者的 .agents 目录。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "技能",
+      "工程师",
+      "AI代理",
+      "开发工具"
+    ],
+    "highlights": [
+      "面向真实工程师的技能集合",
+      "内容直接来自作者的 .agents 目录"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:336454",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个在 GitHub 上发布的智能体技能框架与软件开发方法论，强调实用有效。",
+    "score": 7,
+    "tags": [
+      "智能体框架",
+      "软件开发方法论",
+      "GitHub项目",
+      "AI工具"
+    ],
+    "highlights": [
+      "提供智能体技能框架",
+      "包含软件开发方法论",
+      "强调实用有效"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:321366",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 AI 编程代理的性能优化框架，为 Claude Code、Codex、Opencode、Cursor 等工具提供技能、本能、记忆、安全和研究优先的开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编程代理",
+      "性能优化",
+      "开发工具",
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "highlights": [
+      "代理框架性能优化系统",
+      "覆盖技能、本能、记忆、安全与研究优先开发",
+      "兼容 Claude Code、Codex、Opencode、Cursor 等多种工具"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:270708",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，定位为随用户成长的智能体（agent），强调可扩展与持续演进的能力。",
+    "score": 6,
+    "tags": [
+      "AI Agent",
+      "GitHub",
+      "NousResearch",
+      "开源项目"
+    ],
+    "highlights": [
+      "定位为随用户成长的智能体",
+      "由 NousResearch 发布"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:240124",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编码陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "LLM编码",
+      "提示工程",
+      "Karpathy",
+      "开发工具"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编码陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:232521",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码代理项目，托管于 GitHub，提供自动化编码辅助能力。",
+    "score": 6,
+    "tags": [
+      "开源",
+      "编码代理",
+      "AI",
+      "GitHub"
+    ],
+    "highlights": [
+      "开源编码代理",
+      "GitHub 托管"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:219478",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是面向 AI 智能体的知识基础设施，将智能体连接到网络以及 Alexandria 知识库，从而提升智能体的能力。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "AI智能体",
+      "网页抓取",
+      "知识库",
+      "开发者工具"
+    ],
+    "highlights": [
+      "为智能体提供知识基础设施",
+      "连接智能体与网络",
+      "接入 Alexandria 知识库"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-12",
+    "popularity": "stars:213878",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码的工作流自动化平台，具备原生 AI 能力，结合可视化构建与自定义代码，支持自托管或云端部署，并提供 400 多个集成。",
+    "score": 9,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "可视化编程",
+      "集成平台"
+    ],
+    "highlights": [
+      "公平代码工作流自动化平台",
+      "原生 AI 能力",
+      "可视化构建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Fri, 11 Dec 2026 08:57:01 +0000",
+    "popularity": "",
+    "content": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 863 # Comments: 177",
+    "summary": "OpenFace 是一个为开源 AI 模型提供永久存档的项目，在 Hacker News 上获得 863 分和 177 条评论。",
+    "score": 8,
+    "tags": [
+      "AI",
+      "开源",
+      "模型存档",
+      "Hacker News"
+    ],
+    "highlights": [
+      "为开源 AI 模型提供永久存档",
+      "Hacker News 热度 863 分",
+      "177 条评论"
+    ]
+  },
+  {
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Fri, 11 Dec 2026 05:00:21 +0000",
+    "popularity": "",
+    "content": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1091 # Comments: 191",
+    "summary": "该页面标题为“你的儿子是开源AI黑客吗？”，链接指向一篇2001年的文档，内容涉及安全主题，并在Hacker News上获得1091分和191条评论。",
+    "score": 5,
+    "tags": [
+      "开源AI",
+      "安全",
+      "Hacker News"
+    ],
+    "highlights": [
+      "标题提出关于开源AI黑客的疑问",
+      "链接指向2001年的安全文档",
+      "Hacker News上获得1091分和191条评论"
+    ]
+  },
+  {
+    "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+    "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Fri, 11 Dec 2026 18:53:08 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该页面是 Google Research 的一篇出版物，标题为《Why Agentic Coding Feels More Draining Than Manual Coding》，讨论代理式编程（agentic coding）为何比手动编程更令人疲惫。提供的正文内容仅包含指向 Lobsters 评论页面的链接，没有实质性的文章摘要或研究发现细节。",
+    "score": 3,
+    "tags": [
+      "agentic coding",
+      "developer productivity",
+      "cognitive load",
+      "Google Research",
+      "software engineering"
+    ],
+    "highlights": [
+      "标题对比代理式编程与手动编程的疲劳程度",
+      "内容仅包含 Lobsters 评论链接，缺少正文细节"
+    ]
+  },
+  {
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Fri, 11 Dec 2026 18:40:38 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该论文探讨了进化策略（Evolution Strategies）在大规模语言模型微调中的应用，提出其作为超越强化学习的替代方法。",
+    "score": 7,
+    "tags": [
+      "进化策略",
+      "LLM微调",
+      "强化学习",
+      "论文"
+    ],
+    "highlights": [
+      "进化策略用于大规模LLM微调",
+      "超越强化学习的方法探索"
+    ]
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "popularity": "",
+    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，定位用于处理最困难的工作任务。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "模型发布",
+      "AI"
+    ],
+    "highlights": [
+      "GPT-6.3 Astra 是 OpenAI 的新旗舰模型",
+      "面向最困难的工作任务"
+    ]
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "summary": "Mozilla used GPT-6 Cyber to test Firefox and found 146 bugs in about three weeks; browser engineers assess the findings and review fixes before they reach users.",
+    "score": 7,
+    "tags": [
+      "Mozilla",
+      "Firefox",
+      "GPT-6 Cyber",
+      "security",
+      "bug finding",
+      "AI-assisted testing"
+    ],
+    "highlights": [
+      "Found 146 Firefox bugs in about three weeks of testing",
+      "Browser engineers assess findings and review fixes before they reach users"
+    ]
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客探讨了在多智能体系统（swarms）中允许智能体之间通信的利弊，对比了群体、单体、留言板和工件库等模式，分析了何时通信能带来收益。",
+    "score": 7,
+    "tags": [
+      "多智能体系统",
+      "群体智能",
+      "通信机制",
+      "AI训练",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "对比群体、单体、留言板和工件库四种模式",
+      "分析智能体间通信的适用场景与收益",
+      "来自Hugging Face的群体训练系列文章"
+    ]
+  },
+  {
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "Hugging Face 发布博客介绍从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制方案，支持大规模数据高效迁移。",
+    "score": 8,
+    "tags": [
+      "Hugging Face",
+      "Amazon S3",
+      "数据迁移",
+      "流式复制",
+      "PB级"
+    ],
+    "highlights": [
+      "PB级流式复制",
+      "S3到Hugging Face Buckets",
+      "大规模数据迁移方案"
+    ]
+  }
+]

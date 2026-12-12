@@ -1,0 +1,24 @@
+{
+  "id": "rss-11202600-016",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "status": "draft",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+  "popularity": "",
+  "summary": "Mozilla used GPT-6 Cyber to test Firefox and found 146 bugs in about three weeks; browser engineers assess the findings and review fixes before they reach users.",
+  "highlights": [
+    "Found 146 Firefox bugs in about three weeks of testing",
+    "Browser engineers assess findings and review fixes before they reach users"
+  ],
+  "score": 7,
+  "tags": [
+    "Mozilla",
+    "Firefox",
+    "GPT-6 Cyber",
+    "security",
+    "bug finding",
+    "AI-assisted testing"
+  ]
+}

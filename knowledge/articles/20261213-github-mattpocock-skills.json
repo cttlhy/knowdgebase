@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-003",
+  "title": "mattpocock/skills",
+  "source": "github",
+  "source_url": "https://github.com/mattpocock/skills",
+  "status": "draft",
+  "url": "https://github.com/mattpocock/skills",
+  "date": "2026-12-13",
+  "popularity": "stars:346294",
+  "summary": "Matt Pocock 的 GitHub 仓库，收录其 .agents 目录中的技能，面向真正的工程师。",
+  "highlights": [
+    "来自 .agents 目录的技能",
+    "面向真正的工程师"
+  ],
+  "score": 6,
+  "tags": [
+    "GitHub",
+    "AI agents",
+    "skills",
+    "developer tools"
+  ]
+}

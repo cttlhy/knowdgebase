@@ -1,0 +1,23 @@
+{
+  "id": "rss-11202618-011",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "status": "draft",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "date": "Fri, 11 Dec 2026 18:40:38 -0600",
+  "popularity": "",
+  "summary": "该论文探讨了进化策略（Evolution Strategies）在大规模语言模型微调中的应用，提出了一种超越强化学习的替代方法，并讨论了其可扩展性。",
+  "highlights": [
+    "提出进化策略作为强化学习的替代方案用于LLM微调",
+    "关注大规模场景下的可扩展性"
+  ],
+  "score": 7,
+  "tags": [
+    "进化策略",
+    "LLM微调",
+    "强化学习",
+    "可扩展性",
+    "论文"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rss-11202600-015",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+  "popularity": "",
+  "summary": "该博客探讨了在AI训练中让群体（swarm）进行通信的利弊，比较了群体、个体、留言板和工件库等协作模式，分析了何时通信能带来收益。",
+  "highlights": [
+    "比较群体与个体协作模式",
+    "分析通信对群体训练的增益条件",
+    "讨论留言板和工件库等共享机制"
+  ],
+  "score": 7,
+  "tags": [
+    "swarm intelligence",
+    "AI training",
+    "collaboration",
+    "communication",
+    "multi-agent"
+  ]
+}

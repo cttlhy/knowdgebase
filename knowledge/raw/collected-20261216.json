@@ -1,0 +1,358 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:500721",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个面向逆向工程的开源项目，宣称可对从应用行为到原生二进制文件的一切进行逆向与重构，并提供 Discord 社区入口。",
+    "score": 5,
+    "tags": [
+      "逆向工程",
+      "开源项目",
+      "二进制分析",
+      "GitHub"
+    ],
+    "highlights": [
+      "覆盖从应用行为到原生二进制的逆向范围",
+      "提供 Discord 社区支持入口"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:396258",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个宣称能真正执行任务的 AI 项目，支持任意操作系统和平台，以“龙虾之道”为特色。",
+    "score": 5,
+    "tags": [
+      "AI",
+      "开源项目",
+      "跨平台",
+      "自动化"
+    ],
+    "highlights": [
+      "宣称能真正执行任务",
+      "支持任意操作系统和平台",
+      "以龙虾之道为特色"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:348448",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "mattpocock/skills 是一个 GitHub 仓库，收录作者 .agents 目录中的技能文件，面向真实工程师，内容简短直接。",
+    "score": 5,
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "Skills",
+      "Developer Tools"
+    ],
+    "highlights": [
+      "来自作者 .agents 目录的技能集合",
+      "面向真实工程师的实用技能"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:338610",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个面向智能体（agentic）的技能框架与软件开发方法论，强调可实际落地的工作方式。",
+    "score": 7,
+    "tags": [
+      "agentic",
+      "skills-framework",
+      "software-development",
+      "methodology",
+      "AI-agent"
+    ],
+    "highlights": [
+      "提供智能体技能框架",
+      "包含软件开发方法论",
+      "强调实用性与可落地性"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:323556",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "ECC 是一个面向 Claude Code、Codex、Opencode、Cursor 等 AI 编程代理的性能优化系统，涵盖技能、本能、记忆、安全与研究优先的开发流程。",
+    "score": 7,
+    "tags": [
+      "AI编程代理",
+      "性能优化",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "开发工具"
+    ],
+    "highlights": [
+      "面向多种 AI 编程代理的性能优化系统",
+      "涵盖技能、本能、记忆与安全等模块",
+      "强调研究优先的开发方式"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:273095",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，其简介为“The agent that grows with you”，即一个能随用户一起成长的智能体。当前提供的内容仅有标题、链接和这一句简介，缺少功能细节、技术栈、使用方式等实质信息，因此无法深入评估其能力与成熟度。",
+    "score": 3,
+    "tags": [
+      "AI Agent",
+      "开源项目",
+      "GitHub",
+      "NousResearch",
+      "智能体"
+    ],
+    "highlights": [
+      "项目定位为可随用户成长的智能体",
+      "由 NousResearch 发布",
+      "当前仅有简介，缺少功能与技术细节"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:241435",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编程常见陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "CLAUDE.md",
+      "LLM 编程",
+      "提示工程",
+      "AI 编程助手"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编程陷阱的观察",
+      "聚焦 LLM 编码常见问题与规避"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:233376",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码智能体（coding agent）项目，托管于 GitHub，页面内容仅提供简短描述，未包含更多功能细节。",
+    "score": 5,
+    "tags": [
+      "开源",
+      "编码智能体",
+      "AI Agent",
+      "GitHub"
+    ],
+    "highlights": [
+      "开源编码智能体项目",
+      "GitHub 仓库 anomalyco/opencode"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:220792",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是面向智能体的知识基础设施，将智能体连接到网络以及名为 Alexandria 的通用知识库，以提升智能体的知识获取能力。",
+    "score": 7,
+    "tags": [
+      "知识基础设施",
+      "智能体",
+      "网页抓取",
+      "知识库",
+      "AI工具"
+    ],
+    "highlights": [
+      "将智能体连接到网络",
+      "提供 Alexandria 通用知识库",
+      "定位为提升智能体智能程度的知识基础设施"
+    ]
+  },
+  {
+    "title": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "github",
+    "date": "2026-12-16",
+    "popularity": "stars:214271",
+    "content": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "summary": "n8n 是一个公平代码（fair-code）工作流自动化平台，原生支持 AI 能力，结合可视化搭建与自定义代码，支持自托管或云端部署，并提供 400+ 集成。",
+    "score": 8,
+    "tags": [
+      "工作流自动化",
+      "AI",
+      "开源",
+      "自托管",
+      "集成平台"
+    ],
+    "highlights": [
+      "原生 AI 能力",
+      "可视化搭建与自定义代码结合",
+      "支持自托管或云端",
+      "400+ 集成"
+    ]
+  },
+  {
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Tue, 15 Dec 2026 16:52:29 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) with native translators for nine CPU architectures.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/nzfy9w/modus_bare_metal_lisp_for_sovereign\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "modus 是一个自托管的 Common Lisp 实现，可直接在裸机或 QEMU 上启动进入 Lisp REPL，内置网络、SSH 与密码学支持且无需底层操作系统；同时可作为 SBCL 兼容的 modus 命令在 Linux、Windows 和 macOS 上运行。其编译器面向可移植虚拟机 MVM，并提供九种 CPU 架构的原生翻译器。",
+    "score": 8,
+    "tags": [
+      "Common Lisp",
+      "裸机",
+      "自托管",
+      "虚拟机",
+      "编译器",
+      "系统编程",
+      "跨平台"
+    ],
+    "highlights": [
+      "自托管 Common Lisp，可直接在裸机或 QEMU 上启动进入 REPL",
+      "无需操作系统即可提供网络、SSH 与密码学功能",
+      "可作为 SBCL 兼容命令在 Linux、Windows、macOS 上运行",
+      "编译器面向可移植虚拟机 MVM，支持九种 CPU 架构的原生翻译器"
+    ]
+  },
+  {
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "url": "https://www.namtao.com/it-s-not-wasted-data",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Tue, 15 Dec 2026 16:02:29 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;Also available in video/audio form: &lt;a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\"&gt;https://www.youtube.com/watch?v=pqiZhn0zp0c&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "文章探讨人类与AI在训练数据上的差异，指出数据并非浪费，并附有视频/音频版本及讨论链接。",
+    "score": 5,
+    "tags": [
+      "AI训练",
+      "训练数据",
+      "人机对比"
+    ],
+    "highlights": [
+      "讨论人类与AI训练数据的差异",
+      "提供视频/音频形式",
+      "包含社区讨论链接"
+    ]
+  },
+  {
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "popularity": "",
+    "content": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "summary": "文章探讨在超级智能AI时代，获取建议的成本仍为人类判断力留出空间，分析人类判断为何依然重要。",
+    "score": 6,
+    "tags": [
+      "AI",
+      "人类判断",
+      "超级智能",
+      "决策"
+    ],
+    "highlights": [
+      "探讨超级智能AI背景下人类判断力的价值",
+      "分析获取建议的成本与人类判断空间的关系"
+    ]
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估了一个 NGINX HTTP/2 漏洞，发现某些缺陷可能比此前认为的更容易被可靠利用。",
+    "score": 6,
+    "tags": [
+      "OpenAI",
+      "GPT-6 Cyber",
+      "动态怪异机器编程",
+      "NGINX",
+      "HTTP/2",
+      "漏洞评估",
+      "网络安全"
+    ],
+    "highlights": [
+      "使用 GPT-6 Cyber 进行漏洞评估",
+      "采用动态怪异机器编程方法",
+      "针对 NGINX HTTP/2 漏洞",
+      "部分缺陷可能比此前认为的更易被可靠利用"
+    ]
+  },
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Tue, 15 Dec 2026 18:00:53 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "NVIDIA 发布 Kumo-Labs 表格语言预测模型，将表格上下文学习能力引入大语言模型，使 LLM 能够直接处理表格数据并进行预测。",
+    "score": 7,
+    "tags": [
+      "NVIDIA",
+      "表格数据",
+      "上下文学习",
+      "大语言模型",
+      "机器学习"
+    ],
+    "highlights": [
+      "将表格上下文学习引入 LLM",
+      "支持直接对表格数据进行预测",
+      "由 NVIDIA 发布"
+    ]
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Tue, 15 Dec 2026 15:47:52 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客介绍了 Ash 项目：在仅 8 GB 内存的 Jetson 设备上驱动真实机械臂，其技能先在仿真中学习，再迁移到真实硬件。内容聚焦于仿真到现实的技能迁移与低资源边缘部署。",
+    "score": 7,
+    "tags": [
+      "机器人",
+      "仿真到现实",
+      "Jetson",
+      "边缘计算",
+      "技能学习",
+      "机械臂"
+    ],
+    "highlights": [
+      "在 8 GB Jetson 上驱动真实机械臂",
+      "技能先在仿真中学习再部署到真实硬件",
+      "展示低资源边缘设备上的机器人技能迁移"
+    ]
+  }
+]

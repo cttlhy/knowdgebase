@@ -1,0 +1,27 @@
+{
+  "id": "rss-15202618-014",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "rss",
+  "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "status": "draft",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+  "popularity": "",
+  "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估了一个 NGINX HTTP/2 漏洞，发现某些缺陷可能比此前认为的更容易被可靠利用。",
+  "highlights": [
+    "使用 GPT-6 Cyber 进行漏洞评估",
+    "采用动态怪异机器编程方法",
+    "针对 NGINX HTTP/2 漏洞",
+    "部分缺陷可能比此前认为的更易被可靠利用"
+  ],
+  "score": 6,
+  "tags": [
+    "OpenAI",
+    "GPT-6 Cyber",
+    "动态怪异机器编程",
+    "NGINX",
+    "HTTP/2",
+    "漏洞评估",
+    "网络安全"
+  ]
+}

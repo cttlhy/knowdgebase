@@ -21,5 +21,10 @@
     "Diffusers",
     "推理优化",
     "模型压缩"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261225"
+  }
 }

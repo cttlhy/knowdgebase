@@ -1,0 +1,22 @@
+{
+  "id": "github-20261225-008",
+  "title": "anomalyco/opencode",
+  "source": "github",
+  "source_url": "https://github.com/anomalyco/opencode",
+  "status": "draft",
+  "url": "https://github.com/anomalyco/opencode",
+  "date": "2026-12-25",
+  "popularity": "stars:236231",
+  "summary": "anomalyco/opencode 是一个开源编码智能体（coding agent）项目，仓库内容极简，仅以一句话介绍其定位。",
+  "highlights": [
+    "开源编码智能体",
+    "项目定位为 coding agent"
+  ],
+  "score": 3,
+  "tags": [
+    "开源项目",
+    "编码智能体",
+    "AI编程工具",
+    "GitHub"
+  ]
+}

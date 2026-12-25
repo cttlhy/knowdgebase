@@ -1,0 +1,24 @@
+{
+  "id": "github-20261225-010",
+  "title": "DietrichGebert/ponytail",
+  "source": "github",
+  "source_url": "https://github.com/DietrichGebert/ponytail",
+  "status": "draft",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "date": "2026-12-25",
+  "popularity": "stars:219586",
+  "summary": "一个让 AI 编程代理模仿“最懒资深开发者”思维的项目，核心理念是“最好的代码是你从未写过的代码”，倡导少写代码、避免过度工程。",
+  "highlights": [
+    "让 AI agent 像最懒的资深开发者一样思考",
+    "核心理念：最好的代码是你从未写过的代码",
+    "倡导减少不必要的代码与过度工程"
+  ],
+  "score": 6,
+  "tags": [
+    "AI编程代理",
+    "开发者工具",
+    "极简主义",
+    "代码哲学",
+    "GitHub项目"
+  ]
+}

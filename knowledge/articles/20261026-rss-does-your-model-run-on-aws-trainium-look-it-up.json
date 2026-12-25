@@ -20,5 +20,10 @@
     "Hugging Face",
     "模型兼容性",
     "机器学习"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261225"
+  }
 }

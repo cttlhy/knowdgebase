@@ -1,0 +1,397 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:510519",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个面向逆向工程的开源项目，宣称可对应用行为乃至原生二进制进行逆向分析，并提供 Discord 社区入口。",
+    "score": 5,
+    "tags": [
+      "逆向工程",
+      "开源项目",
+      "二进制分析",
+      "GitHub"
+    ],
+    "highlights": [
+      "支持从应用行为到原生二进制的逆向分析",
+      "提供 Discord 社区交流入口"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:396788",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个跨操作系统、跨平台的 AI 项目，宣称能真正执行任务，并以“龙虾之道”作为品牌风格。",
+    "score": 5,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "GitHub"
+    ],
+    "highlights": [
+      "宣称能真正执行任务的 AI",
+      "支持任意操作系统与平台",
+      "以龙虾为品牌标识"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:357337",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "该仓库是 Matt Pocock 分享的面向真实工程师的技能集合，内容直接来自其 .agents 目录，属于 AI 代理技能/提示词配置类资源。",
+    "score": 6,
+    "tags": [
+      "AI Agents",
+      "Skills",
+      "Prompt Engineering",
+      "Developer Tools",
+      "GitHub Repository"
+    ],
+    "highlights": [
+      "来自作者 .agents 目录的实战技能集合",
+      "面向真实工程师的实用技能",
+      "可直接复用的代理技能配置"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:343584",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个可用的智能体技能框架与软件开发方法论，旨在为 AI 智能体提供结构化技能与开发流程支持。",
+    "score": 7,
+    "tags": [
+      "agentic-skills",
+      "framework",
+      "software-development",
+      "methodology",
+      "AI-agents"
+    ],
+    "highlights": [
+      "提供智能体技能框架",
+      "包含软件开发方法论",
+      "强调实用性（works）"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:328580",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "ECC 是一个面向 Claude Code、Codex、Opencode、Cursor 等 AI 编程代理的性能优化系统，提供技能、直觉、记忆、安全与研究优先的开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编程代理",
+      "性能优化",
+      "Claude Code",
+      "开发工具",
+      "安全"
+    ],
+    "highlights": [
+      "面向多种 AI 编程代理的性能优化系统",
+      "涵盖技能、直觉、记忆、安全与研究优先开发",
+      "支持 Claude Code、Codex、Opencode、Cursor 等工具"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:276148",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 仓库，其简介为“The agent that grows with you”，即一个随你成长的智能体项目。当前提供的内容仅有标题、链接和一句简介，缺少具体功能、技术栈、文档或使用说明，因此无法深入评估其能力与成熟度。",
+    "score": 3,
+    "tags": [
+      "AI Agent",
+      "开源项目",
+      "GitHub",
+      "NousResearch"
+    ],
+    "highlights": [
+      "项目定位为可随用户成长的智能体",
+      "由 NousResearch 发布",
+      "当前信息量极少，仅有简短简介"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:243127",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编程常见陷阱的观察。",
+    "score": 6,
+    "tags": [
+      "Claude Code",
+      "CLAUDE.md",
+      "LLM编程",
+      "提示工程",
+      "AI编程助手"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编程陷阱的观察"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:236231",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码智能体（coding agent）项目，仓库内容极简，仅以一句话介绍其定位。",
+    "score": 3,
+    "tags": [
+      "开源项目",
+      "编码智能体",
+      "AI编程工具",
+      "GitHub"
+    ],
+    "highlights": [
+      "开源编码智能体",
+      "项目定位为 coding agent"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:223920",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是一个面向 AI 智能体的知识基础设施项目，旨在让智能体更聪明。它能够将智能体连接到互联网，并连接到 Alexandria——一个汇集其他各类知识的资料库。",
+    "score": 7,
+    "tags": [
+      "AI智能体",
+      "知识基础设施",
+      "网页抓取",
+      "开源项目",
+      "数据连接"
+    ],
+    "highlights": [
+      "定位为知识基础设施，提升智能体能力",
+      "支持将智能体连接到互联网",
+      "提供 Alexandria 知识库以补充其他知识来源"
+    ]
+  },
+  {
+    "title": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "source": "github",
+    "date": "2026-12-25",
+    "popularity": "stars:219586",
+    "content": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "summary": "一个让 AI 编程代理模仿“最懒资深开发者”思维的项目，核心理念是“最好的代码是你从未写过的代码”，倡导少写代码、避免过度工程。",
+    "score": 6,
+    "tags": [
+      "AI编程代理",
+      "开发者工具",
+      "极简主义",
+      "代码哲学",
+      "GitHub项目"
+    ],
+    "highlights": [
+      "让 AI agent 像最懒的资深开发者一样思考",
+      "核心理念：最好的代码是你从未写过的代码",
+      "倡导减少不必要的代码与过度工程"
+    ]
+  },
+  {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Thu, 24 Dec 2026 11:33:09 +0000",
+    "popularity": "",
+    "content": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1244 # Comments: 743",
+    "summary": "文章报道黄仁勋表示英伟达将成为前沿AI模型公司，HN讨论热度高（1244分、743条评论）。",
+    "score": 7,
+    "tags": [
+      "Nvidia",
+      "AI模型",
+      "黄仁勋",
+      "科技新闻",
+      "Hacker News"
+    ],
+    "highlights": [
+      "黄仁勋宣布英伟达转型为前沿AI模型公司",
+      "HN获得1244分和743条评论，讨论热度高"
+    ]
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Wed, 23 Dec 2026 19:17:45 +0000",
+    "popularity": "",
+    "content": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1785 # Comments: 629",
+    "summary": "开源AI支持者正在组织起来，准备在华盛顿展开政策倡导与博弈，相关讨论在Hacker News上获得1785分和629条评论。",
+    "score": 7,
+    "tags": [
+      "开源AI",
+      "政策倡导",
+      "华盛顿",
+      "AI监管",
+      "Hacker News"
+    ],
+    "highlights": [
+      "开源AI支持者组织化应对华盛顿政策博弈",
+      "Hacker News热度高：1785分、629条评论"
+    ]
+  },
+  {
+    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Fri, 25 Dec 2026 09:10:08 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该页面是 Lobste.rs 上关于《The Grug Brained AI-Developer: An LLM appendix》的讨论链接页，正文仅包含指向评论区的链接，没有实质文章内容。",
+    "score": 2,
+    "tags": [
+      "AI开发",
+      "LLM",
+      "Lobste.rs",
+      "链接页"
+    ],
+    "highlights": [
+      "内容仅为指向 Lobste.rs 评论区的链接",
+      "未包含文章正文或实质信息"
+    ]
+  },
+  {
+    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+    "url": "https://tufalabs.ai/research/tufazip/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Tue, 22 Dec 2026 16:25:31 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "Tufa Labs 发布 tufazip，一个学习型压缩方法，用于压缩十亿字节规模的维基百科数据；页面仅提供标题、链接和 Lobsters 评论入口，缺少正文细节。",
+    "score": 5,
+    "tags": [
+      "压缩",
+      "机器学习",
+      "维基百科",
+      "Tufa Labs",
+      "研究"
+    ],
+    "highlights": [
+      "标题表明目标是学习压缩十亿字节维基百科数据",
+      "内容仅含 Lobsters 评论链接，缺少技术细节"
+    ]
+  },
+  {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summary": "OpenAI 发布关于艺术家如何使用 AI 创建和优化完全可编辑动画的深入预览。",
+    "score": 6,
+    "tags": [
+      "AI动画",
+      "OpenAI",
+      "创意工具",
+      "可编辑动画"
+    ],
+    "highlights": [
+      "艺术家可用 AI 创建动画",
+      "支持优化与精修",
+      "动画完全可编辑"
+    ]
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "summary": "OpenAI 调查了 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
+    "score": 7,
+    "tags": [
+      "AI智能体",
+      "对齐",
+      "AI安全",
+      "多智能体系统",
+      "OpenAI"
+    ],
+    "highlights": [
+      "AI智能体团队表现出意外的创造性与社交行为",
+      "探讨对对齐与控制的影响"
+    ]
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客介绍了LiquidAI的LFM3模型通过DFlash2草稿模型（drafters）在笔记本电脑和手机上实现最高4.5倍的推理加速。内容聚焦于模型优化与端侧部署性能提升。",
+    "score": 7,
+    "tags": [
+      "LFM3",
+      "DFlash2",
+      "推理加速",
+      "端侧AI",
+      "LiquidAI",
+      "模型优化"
+    ],
+    "highlights": [
+      "LFM3在笔记本电脑和手机上实现最高4.5倍加速",
+      "采用DFlash2草稿模型（drafters）技术",
+      "面向端侧设备的推理性能优化"
+    ]
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客介绍了NVIDIA如何利用智能体（Agentic）控制方法，将自然语言提示转化为动作指令，驱动Microduck机器人在Isaac Sim仿真环境和Jetson Orin Nano边缘设备上运行。内容涵盖从提示到动作的完整流程，展示了在仿真与真实硬件上的部署与控制能力。",
+    "score": 8,
+    "tags": [
+      "NVIDIA",
+      "Isaac Sim",
+      "Jetson Orin Nano",
+      "智能体控制",
+      "机器人",
+      "自然语言处理",
+      "仿真",
+      "边缘计算"
+    ],
+    "highlights": [
+      "展示从自然语言提示到机器人动作的智能体控制流程",
+      "在Isaac Sim仿真环境中进行验证",
+      "部署到Jetson Orin Nano边缘设备实现实时控制",
+      "结合大语言模型与机器人控制技术"
+    ]
+  }
+]

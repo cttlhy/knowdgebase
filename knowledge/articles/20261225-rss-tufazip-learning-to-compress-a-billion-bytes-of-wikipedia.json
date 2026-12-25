@@ -1,0 +1,23 @@
+{
+  "id": "rss-22202616-014",
+  "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+  "source": "rss",
+  "source_url": "https://tufalabs.ai/research/tufazip/",
+  "status": "draft",
+  "url": "https://tufalabs.ai/research/tufazip/",
+  "date": "Tue, 22 Dec 2026 16:25:31 -0600",
+  "popularity": "",
+  "summary": "Tufa Labs 发布 tufazip，一个学习型压缩方法，用于压缩十亿字节规模的维基百科数据；页面仅提供标题、链接和 Lobsters 评论入口，缺少正文细节。",
+  "highlights": [
+    "标题表明目标是学习压缩十亿字节维基百科数据",
+    "内容仅含 Lobsters 评论链接，缺少技术细节"
+  ],
+  "score": 5,
+  "tags": [
+    "压缩",
+    "机器学习",
+    "维基百科",
+    "Tufa Labs",
+    "研究"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "github-20261225-005",
+  "title": "affaan-m/ECC",
+  "source": "github",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "status": "draft",
+  "url": "https://github.com/affaan-m/ECC",
+  "date": "2026-12-25",
+  "popularity": "stars:328580",
+  "summary": "ECC 是一个面向 Claude Code、Codex、Opencode、Cursor 等 AI 编程代理的性能优化系统，提供技能、直觉、记忆、安全与研究优先的开发能力。",
+  "highlights": [
+    "面向多种 AI 编程代理的性能优化系统",
+    "涵盖技能、直觉、记忆、安全与研究优先开发",
+    "支持 Claude Code、Codex、Opencode、Cursor 等工具"
+  ],
+  "score": 7,
+  "tags": [
+    "AI编程代理",
+    "性能优化",
+    "Claude Code",
+    "开发工具",
+    "安全"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261225"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "github-20261225-004",
+  "title": "obra/superpowers",
+  "source": "github",
+  "source_url": "https://github.com/obra/superpowers",
+  "status": "draft",
+  "url": "https://github.com/obra/superpowers",
+  "date": "2026-12-25",
+  "popularity": "stars:343584",
+  "summary": "obra/superpowers 是一个可用的智能体技能框架与软件开发方法论，旨在为 AI 智能体提供结构化技能与开发流程支持。",
+  "highlights": [
+    "提供智能体技能框架",
+    "包含软件开发方法论",
+    "强调实用性（works）"
+  ],
+  "score": 7,
+  "tags": [
+    "agentic-skills",
+    "framework",
+    "software-development",
+    "methodology",
+    "AI-agents"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261225"
+  }
+}

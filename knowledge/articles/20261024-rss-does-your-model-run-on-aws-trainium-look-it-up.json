@@ -19,5 +19,10 @@
     "Hugging Face",
     "模型兼容性",
     "torch-neuronx"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261225"
+  }
 }

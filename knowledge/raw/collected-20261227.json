@@ -1,0 +1,193 @@
+[
+  {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Sun, 27 Dec 2026 09:16:39 +0000",
+    "popularity": "",
+    "content": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 265 # Comments: 168",
+    "summary": "日本年度词汇为“gyurareru”，意指因人工智能而失去工作，反映了AI对就业的冲击。",
+    "score": 7,
+    "tags": [
+      "日本",
+      "年度词汇",
+      "人工智能",
+      "就业",
+      "社会现象"
+    ],
+    "highlights": [
+      "日本年度词汇聚焦AI导致的失业问题",
+      "“gyurareru”成为社会关注热词",
+      "Hacker News上获得265分和168条评论"
+    ]
+  },
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Sat, 26 Dec 2026 16:19:19 +0000",
+    "popularity": "",
+    "content": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1104 # Comments: 437",
+    "summary": "文章指出，前沿 AI 能力大约在 11 个月后才会出现在可在笔记本电脑上运行的开源模型中，反映出前沿闭源模型与本地可部署开源模型之间存在约 11 个月的能力差距。",
+    "score": 8,
+    "tags": [
+      "AI",
+      "开源模型",
+      "前沿模型",
+      "本地部署",
+      "能力差距",
+      "Epoch AI"
+    ],
+    "highlights": [
+      "前沿 AI 与笔记本级开源模型之间存在约 11 个月的能力滞后",
+      "关注可在本地设备运行的开源模型发展速度",
+      "来自 Epoch AI 的数据洞察，HN 讨论热度高（1104 分、437 条评论）"
+    ]
+  },
+  {
+    "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+    "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Sun, 27 Dec 2026 08:37:41 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to build a compaction tool for e-books that can be plugged in via USB drive to a mobile and read offline. (It needed to be fast, compact compression and fast extraction too.... ) .. So here's the result... Rest of the text below is gemini generated and me edited..I'm yet to dive into the details... I hope to find time to do that and blog here &lt;a href=\"https://softwaremechanic.mataroa.blog/\" rel=\"ugc\"&gt;https://softwaremechanic.mataroa.blog/&lt;/a&gt;&lt;/p&gt; &lt;p&gt;#Gen.AI text below:&lt;/p&gt; &lt;p&gt;I built ShardStow (v0.0.15) to see how far neural text compression can go under strict reader constraints: pure integer math (no f32/f64 in the reader crates), no mmap, CPU-only decode (AVX2/VNNI, NEON/SDOT, scalar fallback), and no body inverted index or vector DB on the USB drive.&lt;/p&gt; &lt;p&gt;Full tables and raw telemetry are in encoder/MODEL_RESULTS.md and encoder/models_registry.json. The github repo is at &lt;a href=\"https://github.com/nandhinianandj/shardstow\" rel=\"ugc\"&gt;https://github.com/nandhinianandj/shardstow&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "ShardStow 是一个用 Rust 编写的离线神经电子书压缩与阅读工具，旨在将电子书压缩后通过 USB 驱动器在 Android 设备上离线阅读。它采用纯整数运算、无 mmap、仅 CPU 解码（支持 AVX2/VNNI、NEON/SDOT 和标量回退），并且不在 USB 驱动器上使用正文倒排索引或向量数据库。项目由作者在 AI 辅助下开发，目前版本为 v0.0.15，代码和模型结果已开源。",
+    "score": 7,
+    "tags": [
+      "Rust",
+      "神经压缩",
+      "电子书",
+      "离线阅读",
+      "Android",
+      "USB",
+      "整数运算",
+      "CPU解码"
+    ],
+    "highlights": [
+      "纯整数数学实现，阅读器 crate 中不使用 f32/f64",
+      "不使用 mmap，仅 CPU 解码，支持 AVX2/VNNI、NEON/SDOT 和标量回退",
+      "USB 驱动器上不存储正文倒排索引或向量数据库",
+      "针对快速压缩和快速提取进行了优化",
+      "提供完整的模型结果和遥测数据"
+    ]
+  },
+  {
+    "title": "Endings and Beginnings of Software Development",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Sun, 27 Dec 2026 07:01:36 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/tf7snb/endings_beginnings_software\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该条目是 Armin Ronacher 博客文章《Endings and Beginnings of Software Development》的链接，附有 Lobsters 讨论链接，但未提供正文内容，无法分析具体观点。",
+    "score": 3,
+    "tags": [
+      "软件开发生命周期",
+      "博客文章",
+      "Lobsters 讨论",
+      "链接条目"
+    ],
+    "highlights": [
+      "标题指向软件开发的结束与开始主题",
+      "仅包含 Lobsters 评论链接，缺少正文内容"
+    ]
+  },
+  {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summary": "OpenAI 发布文章《Animating worlds》，深入预览艺术家如何利用 AI 创建并完善完全可编辑的动画。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "AI动画",
+      "生成式AI",
+      "创意工具",
+      "动画制作"
+    ],
+    "highlights": [
+      "艺术家可用 AI 创建动画",
+      "支持完善完全可编辑的动画",
+      "面向创意工作流的 AI 应用预览"
+    ]
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "summary": "OpenAI 调查了 AI 智能体团队中出现的意外创造性和社交行为，并探讨这些行为对对齐与控制的影响。",
+    "score": 7,
+    "tags": [
+      "AI智能体",
+      "对齐",
+      "AI安全",
+      "多智能体系统",
+      "OpenAI"
+    ],
+    "highlights": [
+      "AI智能体团队表现出意外的创造性和社交行为",
+      "探讨对对齐与控制的影响"
+    ]
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "LiquidAI 发布博客，介绍 LFM3 模型配合 DFlash2 草稿模型（drafter）在笔记本电脑和手机上实现最高 4.5 倍加速。",
+    "score": 7,
+    "tags": [
+      "LFM3",
+      "DFlash2",
+      "推理加速",
+      "端侧AI",
+      "LiquidAI",
+      "草稿模型"
+    ],
+    "highlights": [
+      "LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "采用 DFlash2 草稿模型实现加速",
+      "面向端侧设备的推理优化"
+    ]
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客介绍了NVIDIA如何利用智能体（Agentic）控制方法，将自然语言提示转化为动作，控制Microduck机器人在Isaac Sim仿真环境和Jetson Orin Nano边缘设备上运行。内容涵盖从提示到行动的完整流程，展示了在仿真与真实硬件上的部署。",
+    "score": 8,
+    "tags": [
+      "NVIDIA",
+      "Isaac Sim",
+      "Jetson Orin Nano",
+      "智能体控制",
+      "机器人",
+      "自然语言处理",
+      "仿真"
+    ],
+    "highlights": [
+      "展示从自然语言提示到机器人动作的智能体控制流程",
+      "在Isaac Sim仿真环境中进行验证",
+      "部署到Jetson Orin Nano边缘计算设备",
+      "结合仿真与真实硬件实现Microduck机器人控制"
+    ]
+  }
+]

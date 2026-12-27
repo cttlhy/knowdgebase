@@ -1,0 +1,28 @@
+{
+  "id": "rss-23202600-006",
+  "title": "A Sonnet for Another Machine",
+  "source": "rss",
+  "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "status": "draft",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+  "popularity": "",
+  "summary": "OpenAI 调查了 AI 智能体团队中出现的意外创造性和社交行为，并探讨这些行为对对齐与控制的影响。",
+  "highlights": [
+    "AI智能体团队表现出意外的创造性和社交行为",
+    "探讨对对齐与控制的影响"
+  ],
+  "score": 7,
+  "tags": [
+    "AI智能体",
+    "对齐",
+    "AI安全",
+    "多智能体系统",
+    "OpenAI"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261227"
+  }
+}

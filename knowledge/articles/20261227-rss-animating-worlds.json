@@ -1,0 +1,29 @@
+{
+  "id": "rss-23202600-005",
+  "title": "Animating worlds",
+  "source": "rss",
+  "source_url": "https://openai.com/index/animating-worlds",
+  "status": "draft",
+  "url": "https://openai.com/index/animating-worlds",
+  "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+  "popularity": "",
+  "summary": "OpenAI 发布文章《Animating worlds》，深入预览艺术家如何利用 AI 创建并完善完全可编辑的动画。",
+  "highlights": [
+    "艺术家可用 AI 创建动画",
+    "支持完善完全可编辑的动画",
+    "面向创意工作流的 AI 应用预览"
+  ],
+  "score": 7,
+  "tags": [
+    "OpenAI",
+    "AI动画",
+    "生成式AI",
+    "创意工具",
+    "动画制作"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261227"
+  }
+}

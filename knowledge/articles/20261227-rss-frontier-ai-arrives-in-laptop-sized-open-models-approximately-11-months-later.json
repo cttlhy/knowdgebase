@@ -1,0 +1,30 @@
+{
+  "id": "rss-26202616-002",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "source": "rss",
+  "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "status": "draft",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "date": "Sat, 26 Dec 2026 16:19:19 +0000",
+  "popularity": "",
+  "summary": "文章指出，前沿 AI 能力大约在 11 个月后才会出现在可在笔记本电脑上运行的开源模型中，反映出前沿闭源模型与本地可部署开源模型之间存在约 11 个月的能力差距。",
+  "highlights": [
+    "前沿 AI 与笔记本级开源模型之间存在约 11 个月的能力滞后",
+    "关注可在本地设备运行的开源模型发展速度",
+    "来自 Epoch AI 的数据洞察，HN 讨论热度高（1104 分、437 条评论）"
+  ],
+  "score": 8,
+  "tags": [
+    "AI",
+    "开源模型",
+    "前沿模型",
+    "本地部署",
+    "能力差距",
+    "Epoch AI"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261227"
+  }
+}

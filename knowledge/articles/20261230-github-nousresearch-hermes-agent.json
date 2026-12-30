@@ -1,0 +1,23 @@
+{
+  "id": "github-20261230-006",
+  "title": "NousResearch/hermes-agent",
+  "source": "github",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "status": "draft",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "date": "2026-12-30",
+  "popularity": "stars:277991",
+  "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，其简介为“The agent that grows with you”，即一个随用户共同成长的智能体。当前提供的内容仅有标题、链接和一句简介，缺少功能细节、技术栈、文档或使用示例，因此无法深入评估其能力与成熟度。",
+  "highlights": [
+    "项目定位为随用户成长的智能体",
+    "由 NousResearch 发布",
+    "当前信息量极少，仅有单句简介"
+  ],
+  "score": 3,
+  "tags": [
+    "AI Agent",
+    "开源项目",
+    "NousResearch",
+    "GitHub"
+  ]
+}

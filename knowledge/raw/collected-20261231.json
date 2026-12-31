@@ -1,0 +1,355 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:518085",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个逆向工程工具项目，宣称可对应用行为乃至原生二进制进行逆向分析，并提供 Discord 社区入口。",
+    "score": 5,
+    "tags": [
+      "逆向工程",
+      "二进制分析",
+      "开源项目",
+      "工具"
+    ],
+    "highlights": [
+      "支持从应用行为到原生二进制的逆向分析",
+      "提供 Discord 社区支持"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:397191",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个宣称能真正执行任务的 AI 项目，支持任意操作系统和平台，以“龙虾之道”为特色。",
+    "score": 3,
+    "tags": [
+      "AI",
+      "开源项目",
+      "跨平台",
+      "GitHub"
+    ],
+    "highlights": [
+      "宣称能真正执行任务的 AI",
+      "支持任意操作系统和平台",
+      "以龙虾之道为特色"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:363301",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "mattpocock/skills 是一个 GitHub 仓库，收录作者 .agents 目录中的技能集合，定位为面向真实工程师的实用技能。",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "Skills",
+      "Developer Tools",
+      "mattpocock"
+    ],
+    "highlights": [
+      "来自作者 .agents 目录的真实技能集合",
+      "面向真实工程师的实用技能",
+      "仓库内容简洁，聚焦技能分享"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:346493",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个面向智能体（agentic）的技能框架与软件开发方法论，强调可实际落地的工作方式。",
+    "score": 6,
+    "tags": [
+      "agentic",
+      "skills-framework",
+      "software-development",
+      "methodology",
+      "github"
+    ],
+    "highlights": [
+      "提供智能体技能框架",
+      "包含软件开发方法论",
+      "强调可实际落地"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:332554",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "affaan-m/ECC 是一个面向 Claude Code、Codex、Opencode、Cursor 等 AI 编码代理的 harness 性能优化系统，涵盖技能、本能、记忆、安全与研究优先开发等模块。",
+    "score": 7,
+    "tags": [
+      "AI编码代理",
+      "性能优化",
+      "agent harness",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "记忆系统",
+      "安全"
+    ],
+    "highlights": [
+      "面向多种 AI 编码代理的 harness 性能优化系统",
+      "包含技能、本能、记忆、安全与研究优先开发等模块",
+      "支持 Claude Code、Codex、Opencode、Cursor 等工具"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:278521",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 项目，其简介为“The agent that grows with you”，即一个会随你成长的智能体。当前提供的内容仅有标题、链接和一句简介，缺少功能细节、技术栈、使用方式等信息。",
+    "score": 3,
+    "tags": [
+      "GitHub",
+      "AI Agent",
+      "NousResearch",
+      "开源项目"
+    ],
+    "highlights": [
+      "项目定位为可随用户成长的智能体",
+      "由 NousResearch 发布"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:244271",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编程常见陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "CLAUDE.md",
+      "LLM 编程",
+      "提示工程",
+      "AI 编程助手"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编程陷阱的观察",
+      "聚焦 LLM 编码常见问题与规避方法"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:238237",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码智能体（coding agent）项目，托管于 GitHub，内容仅包含一句简介，未提供更多功能细节。",
+    "score": 4,
+    "tags": [
+      "开源",
+      "编码智能体",
+      "AI编程",
+      "GitHub项目"
+    ],
+    "highlights": [
+      "开源编码智能体项目",
+      "托管于 GitHub"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:227063",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是一个面向 AI 智能体的知识基础设施项目，旨在让智能体更聪明。它把智能体连接到网页，并连接到 Alexandria——一个汇集其他各类知识的资料库。",
+    "score": 6,
+    "tags": [
+      "Firecrawl",
+      "AI智能体",
+      "知识基础设施",
+      "网页抓取",
+      "知识库"
+    ],
+    "highlights": [
+      "定位为知识基础设施，目标是让智能体更聪明",
+      "连接智能体与网页",
+      "提供 Alexandria 知识资料库"
+    ]
+  },
+  {
+    "title": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "source": "github",
+    "date": "2026-12-31",
+    "popularity": "stars:223091",
+    "content": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "summary": "一个让 AI 编程代理模仿“最懒资深开发者”思维的项目，核心理念是“最好的代码是你从未写过的代码”，倡导少写代码、避免过度工程。",
+    "score": 6,
+    "tags": [
+      "AI agent",
+      "编程哲学",
+      "代码极简",
+      "开发者工具"
+    ],
+    "highlights": [
+      "让 AI 代理像最懒的资深开发者一样思考",
+      "核心理念：最好的代码是你从未写过的代码",
+      "倡导减少不必要的代码与过度设计"
+    ]
+  },
+  {
+    "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+    "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Thu, 31 Dec 2026 01:19:44 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "GNU 项目对 LLM 生成代码的立场：请勿将 LLM 生成的代码安装到 GNU 软件包中。该页面主要从法律角度阐述这一立场，并附有 Lobsters 讨论链接。",
+    "score": 7,
+    "tags": [
+      "GNU",
+      "LLM生成代码",
+      "开源许可",
+      "法律风险",
+      "软件政策"
+    ],
+    "highlights": [
+      "GNU 项目明确要求不要将 LLM 生成的代码安装到 GNU 软件包中",
+      "该立场主要基于法律层面的考量",
+      "内容源自 RMS 在 gnu-prog 邮件列表及 gnu.org 上的表态"
+    ]
+  },
+  {
+    "title": "Anthropic's hidden tracking tool in Claude",
+    "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Wed, 30 Dec 2026 02:09:29 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该条目仅包含指向 Lobste.rs 评论页的链接，正文没有提供关于 Anthropic 在 Claude 中隐藏追踪工具的具体内容，因此无法据此评估事件细节。",
+    "score": 2,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "隐私追踪",
+      "链接聚合"
+    ],
+    "highlights": [
+      "内容仅为 Lobste.rs 评论链接",
+      "缺少关于隐藏追踪工具的具体信息"
+    ]
+  },
+  {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summary": "OpenAI 发布文章《Animating worlds》，深入预览艺术家如何利用 AI 创建并完善完全可编辑的动画。",
+    "score": 6,
+    "tags": [
+      "OpenAI",
+      "AI动画",
+      "生成式AI",
+      "创意工具",
+      "动画制作"
+    ],
+    "highlights": [
+      "艺术家可用 AI 创建动画",
+      "动画完全可编辑",
+      "提供更深入的预览"
+    ]
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "summary": "OpenAI 调查了 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
+    "score": 7,
+    "tags": [
+      "AI agents",
+      "alignment",
+      "AI safety",
+      "OpenAI",
+      "multi-agent systems"
+    ],
+    "highlights": [
+      "AI 智能体团队表现出意外的创造性与社交行为",
+      "探讨对对齐与控制的影响"
+    ]
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "LiquidAI 发布博客，介绍通过 DFlash2 drafters 在笔记本电脑和手机上实现最高 4.5 倍加速的 LFM3 推理优化。",
+    "score": 7,
+    "tags": [
+      "LFM3",
+      "DFlash2",
+      "推理加速",
+      "端侧AI",
+      "LiquidAI"
+    ],
+    "highlights": [
+      "在笔记本电脑和手机上最高实现 4.5 倍加速",
+      "使用 DFlash2 drafters 进行推理优化",
+      "面向端侧设备的 LFM3 性能提升"
+    ]
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客介绍了NVIDIA如何利用智能体（Agentic）控制方法，将自然语言提示转化为动作，驱动Microduck机器人在Isaac Sim仿真环境和Jetson Orin Nano边缘设备上运行。内容涵盖从提示到行动的完整流程，展示了在仿真与真实硬件上的部署能力。",
+    "score": 8,
+    "tags": [
+      "NVIDIA",
+      "Isaac Sim",
+      "Jetson Orin Nano",
+      "智能体控制",
+      "机器人",
+      "自然语言处理",
+      "仿真"
+    ],
+    "highlights": [
+      "展示从自然语言提示到机器人动作的端到端智能体控制流程",
+      "在Isaac Sim仿真环境中验证Microduck机器人控制",
+      "部署到Jetson Orin Nano边缘计算平台实现实际运行",
+      "结合大语言模型与机器人控制，体现具身智能应用"
+    ]
+  }
+]

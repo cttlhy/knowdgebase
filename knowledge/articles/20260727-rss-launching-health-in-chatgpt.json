@@ -20,5 +20,10 @@
     "医疗记录",
     "个性化",
     "美国"
-  ]
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261231"
+  }
 }

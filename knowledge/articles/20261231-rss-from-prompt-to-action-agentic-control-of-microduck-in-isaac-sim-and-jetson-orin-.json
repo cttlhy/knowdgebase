@@ -1,0 +1,32 @@
+{
+  "id": "rss-21202617-016",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+  "popularity": "",
+  "summary": "该博客介绍了NVIDIA如何利用智能体（Agentic）控制方法，将自然语言提示转化为动作，驱动Microduck机器人在Isaac Sim仿真环境和Jetson Orin Nano边缘设备上运行。内容涵盖从提示到行动的完整流程，展示了在仿真与真实硬件上的部署能力。",
+  "highlights": [
+    "展示从自然语言提示到机器人动作的端到端智能体控制流程",
+    "在Isaac Sim仿真环境中验证Microduck机器人控制",
+    "部署到Jetson Orin Nano边缘计算平台实现实际运行",
+    "结合大语言模型与机器人控制，体现具身智能应用"
+  ],
+  "score": 8,
+  "tags": [
+    "NVIDIA",
+    "Isaac Sim",
+    "Jetson Orin Nano",
+    "智能体控制",
+    "机器人",
+    "自然语言处理",
+    "仿真"
+  ],
+  "distribution": {
+    "telegram": false,
+    "feishu": true,
+    "feishu_digest_date": "20261231"
+  }
+}

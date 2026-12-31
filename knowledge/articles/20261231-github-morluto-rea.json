@@ -1,0 +1,22 @@
+{
+  "id": "github-20261231-001",
+  "title": "morluto/rea",
+  "source": "github",
+  "source_url": "https://github.com/morluto/rea",
+  "status": "draft",
+  "url": "https://github.com/morluto/rea",
+  "date": "2026-12-31",
+  "popularity": "stars:518085",
+  "summary": "morluto/rea 是一个逆向工程工具项目，宣称可对应用行为乃至原生二进制进行逆向分析，并提供 Discord 社区入口。",
+  "highlights": [
+    "支持从应用行为到原生二进制的逆向分析",
+    "提供 Discord 社区支持"
+  ],
+  "score": 5,
+  "tags": [
+    "逆向工程",
+    "二进制分析",
+    "开源项目",
+    "工具"
+  ]
+}

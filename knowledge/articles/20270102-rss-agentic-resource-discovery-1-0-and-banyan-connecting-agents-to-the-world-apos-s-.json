@@ -1,0 +1,24 @@
+{
+  "id": "rss-31202600-017",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+  "popularity": "",
+  "summary": "该博客介绍了 Agentic Resource Discovery 1.0 和 Banyan 项目，旨在帮助 AI 代理连接和利用全球开放数据资源。文章阐述了代理如何发现、访问和整合开放数据，并介绍了 Banyan 作为连接代理与开放数据的桥梁。",
+  "highlights": [
+    "提出 Agentic Resource Discovery 1.0 标准",
+    "介绍 Banyan 项目连接代理与开放数据",
+    "探讨代理如何发现和利用开放数据资源"
+  ],
+  "score": 7,
+  "tags": [
+    "AI代理",
+    "开放数据",
+    "资源发现",
+    "Banyan",
+    "Hugging Face"
+  ]
+}

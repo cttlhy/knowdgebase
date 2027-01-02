@@ -1,0 +1,388 @@
+[
+  {
+    "title": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:520313",
+    "content": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summary": "morluto/rea 是一个面向逆向工程的开源项目，宣称可对应用行为乃至原生二进制进行逆向分析，并提供 Discord 社区入口。",
+    "score": 5,
+    "tags": [
+      "逆向工程",
+      "开源项目",
+      "二进制分析",
+      "GitHub"
+    ],
+    "highlights": [
+      "支持从应用行为到原生二进制的逆向分析",
+      "提供 Discord 社区支持"
+    ]
+  },
+  {
+    "title": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:397306",
+    "content": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "summary": "openclaw/openclaw 是一个宣称能真正执行任务的 AI 项目，支持任意操作系统和平台，以“龙虾之道”为特色。",
+    "score": 5,
+    "tags": [
+      "AI",
+      "跨平台",
+      "开源项目",
+      "自动化"
+    ],
+    "highlights": [
+      "宣称能真正执行任务的 AI",
+      "支持任意操作系统和平台",
+      "以龙虾之道为特色"
+    ]
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:365780",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summary": "该仓库是 Matt Pocock 公开的个人 .agents 目录中的技能集合，面向真实工程师，提供实用的 AI 代理技能配置。",
+    "score": 6,
+    "tags": [
+      "AI代理",
+      "技能配置",
+      "开发者工具",
+      "GitHub仓库"
+    ],
+    "highlights": [
+      "来自作者 .agents 目录的真实技能集合",
+      "面向真实工程师的实用技能",
+      "由知名开发者 Matt Pocock 维护"
+    ]
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:347264",
+    "content": "An agentic skills framework & software development methodology that works.",
+    "summary": "obra/superpowers 是一个面向智能体的技能框架与软件开发方法论，强调可实际落地的工作方式。",
+    "score": 7,
+    "tags": [
+      "agentic skills",
+      "软件开发方法论",
+      "AI Agent",
+      "框架"
+    ],
+    "highlights": [
+      "提供智能体技能框架",
+      "包含软件开发方法论",
+      "强调实际可用性"
+    ]
+  },
+  {
+    "title": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:333480",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summary": "ECC 是一个面向 Claude Code、Codex、Opencode、Cursor 等 AI 编程代理的性能优化系统，提供技能、直觉、记忆、安全与研究优先开发能力。",
+    "score": 7,
+    "tags": [
+      "AI编程代理",
+      "性能优化",
+      "Claude Code",
+      "开发工具",
+      "安全"
+    ],
+    "highlights": [
+      "面向多种 AI 编程代理的性能优化系统",
+      "涵盖技能、直觉、记忆与安全等能力",
+      "强调研究优先的开发方式"
+    ]
+  },
+  {
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:278968",
+    "content": "The agent that grows with you",
+    "summary": "NousResearch/hermes-agent 是一个 GitHub 仓库，其描述为“与你共同成长的智能体”，强调可扩展、随用户演进的 agent 定位。",
+    "score": 5,
+    "tags": [
+      "AI Agent",
+      "开源项目",
+      "NousResearch",
+      "GitHub"
+    ],
+    "highlights": [
+      "定位为随用户共同成长的智能体",
+      "由 NousResearch 发布"
+    ]
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:244694",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "summary": "该项目提供一个单一的 CLAUDE.md 文件，用于改善 Claude Code 的行为，内容源自 Andrej Karpathy 对 LLM 编程常见陷阱的观察。",
+    "score": 7,
+    "tags": [
+      "Claude Code",
+      "CLAUDE.md",
+      "LLM编程",
+      "提示工程",
+      "AI编码"
+    ],
+    "highlights": [
+      "单一 CLAUDE.md 文件即可改善 Claude Code 行为",
+      "基于 Andrej Karpathy 对 LLM 编程陷阱的观察",
+      "聚焦 LLM 编码常见问题与规避"
+    ]
+  },
+  {
+    "title": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:238908",
+    "content": "The open source coding agent.",
+    "summary": "anomalyco/opencode 是一个开源编码智能体（coding agent）项目，托管于 GitHub，当前页面内容仅提供项目名称与一句话简介，未包含更多功能细节。",
+    "score": 5,
+    "tags": [
+      "开源项目",
+      "编码智能体",
+      "AI 编程工具",
+      "GitHub"
+    ],
+    "highlights": [
+      "开源编码智能体项目",
+      "GitHub 仓库：anomalyco/opencode"
+    ]
+  },
+  {
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:229012",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summary": "Firecrawl 是一个面向 AI 智能体的知识基础设施项目，旨在让智能体更智能。它能够将智能体连接到互联网，并连接到名为 Alexandria 的综合性知识库。",
+    "score": 7,
+    "tags": [
+      "AI智能体",
+      "知识基础设施",
+      "网页抓取",
+      "开源项目",
+      "数据连接"
+    ],
+    "highlights": [
+      "连接智能体与互联网",
+      "提供 Alexandria 知识库",
+      "定位为知识基础设施"
+    ]
+  },
+  {
+    "title": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "source": "github",
+    "date": "2027-01-02",
+    "popularity": "stars:224312",
+    "content": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "summary": "一个让 AI 编程代理模仿“最懒资深开发者”思维的项目，核心理念是最佳代码是从未写过的代码，倡导少写、复用与克制。",
+    "score": 6,
+    "tags": [
+      "AI编程代理",
+      "开发者工具",
+      "代码哲学",
+      "GitHub项目"
+    ],
+    "highlights": [
+      "让 AI 代理像最懒的资深开发者一样思考",
+      "强调“最好的代码是你从未写过的代码”",
+      "倡导少写代码、复用与克制"
+    ]
+  },
+  {
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Fri, 01 Jan 2027 15:42:20 +0000",
+    "popularity": "",
+    "content": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 432 # Comments: 252",
+    "summary": "文章讨论在 AI 时代参与 Show HN 的挫败感，HN 上获得 432 分和 252 条评论。",
+    "score": 7,
+    "tags": [
+      "Show HN",
+      "Hacker News",
+      "AI",
+      "创业",
+      "社区"
+    ],
+    "highlights": [
+      "讨论 AI 时代 Show HN 的挫败感",
+      "HN 热度高：432 分、252 条评论"
+    ]
+  },
+  {
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "source": "rss",
+    "source_name": "Hacker News Best AI",
+    "date": "Fri, 01 Jan 2027 15:04:49 +0000",
+    "popularity": "",
+    "content": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 467 # Comments: 421",
+    "summary": "文章探讨硅谷对人工智能的痴迷如何呈现出类似宗教的特征，包括信仰、末世论和救赎叙事，并引发关于技术崇拜的批判性讨论。",
+    "score": 8,
+    "tags": [
+      "人工智能",
+      "硅谷文化",
+      "技术宗教",
+      "科技批判",
+      "MIT Press"
+    ],
+    "highlights": [
+      "将硅谷AI热潮类比为宗教现象",
+      "探讨技术信仰与末世论叙事",
+      "引发Hacker News广泛讨论（467分，421条评论）"
+    ]
+  },
+  {
+    "title": "Doing more with less in the age of AI",
+    "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Fri, 01 Jan 2027 12:20:05 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "该条目仅包含指向 Lobsters 讨论帖的链接，正文没有提供关于“AI 时代以更少资源做更多事”的具体内容，无法提炼实质观点。",
+    "score": 1,
+    "tags": [
+      "AI",
+      "链接聚合",
+      "内容缺失"
+    ],
+    "highlights": []
+  },
+  {
+    "title": "Agents Don’t Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "source": "rss",
+    "source_name": "Lobsters AI/ML",
+    "date": "Fri, 01 Jan 2027 09:22:21 -0600",
+    "popularity": "",
+    "content": "&lt;p&gt;I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful.&lt;/p&gt; &lt;p&gt;&lt;a href=\"https://lobste.rs/s/y8xygr/agents_don_t_hallucinate\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "作者分享了一篇关于“智能体不会产生幻觉”的文章，并附上 Lobsters 讨论链接，希望借此澄清过去一年在 Lobsters 和 Hacker News 上关于幻觉问题的讨论。",
+    "score": 4,
+    "tags": [
+      "AI",
+      "agents",
+      "hallucination",
+      "discussion"
+    ],
+    "highlights": [
+      "讨论智能体与幻觉的关系",
+      "引用 Lobsters 上的相关讨论",
+      "面向对 AI 幻觉问题感兴趣的读者"
+    ]
+  },
+  {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summary": "OpenAI 发布文章《Animating worlds》，深入预览艺术家如何利用 AI 创建并完善完全可编辑的动画。",
+    "score": 7,
+    "tags": [
+      "OpenAI",
+      "AI动画",
+      "生成式AI",
+      "艺术创作",
+      "可编辑动画"
+    ],
+    "highlights": [
+      "艺术家可利用 AI 创建动画",
+      "支持对动画进行完善与编辑",
+      "动画完全可编辑"
+    ]
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "rss",
+    "source_name": "OpenAI Blog",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "summary": "OpenAI 调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
+    "score": 7,
+    "tags": [
+      "AI智能体",
+      "对齐",
+      "AI安全",
+      "多智能体系统",
+      "OpenAI"
+    ],
+    "highlights": [
+      "AI智能体团队出现意外的创造性与社交行为",
+      "探讨对对齐与控制的影响"
+    ]
+  },
+  {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "该博客介绍了 Agentic Resource Discovery 1.0 和 Banyan 项目，旨在帮助 AI 代理连接和利用全球开放数据资源。文章阐述了代理如何发现、访问和整合开放数据，并介绍了 Banyan 作为连接代理与开放数据的桥梁。",
+    "score": 7,
+    "tags": [
+      "AI代理",
+      "开放数据",
+      "资源发现",
+      "Banyan",
+      "Hugging Face"
+    ],
+    "highlights": [
+      "提出 Agentic Resource Discovery 1.0 标准",
+      "介绍 Banyan 项目连接代理与开放数据",
+      "探讨代理如何发现和利用开放数据资源"
+    ]
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "rss",
+    "source_name": "Hugging Face Blog",
+    "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "popularity": "",
+    "content": "",
+    "summary": "LiquidAI 发布博客，介绍其 LFM3 模型配合 DFlash2 草稿模型（drafter）在笔记本和手机上最高可实现 4.5 倍推理加速。",
+    "score": 7,
+    "tags": [
+      "LFM3",
+      "DFlash2",
+      "推理加速",
+      "端侧AI",
+      "LiquidAI",
+      "草稿模型"
+    ],
+    "highlights": [
+      "LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "采用 DFlash2 草稿模型实现加速",
+      "面向端侧设备部署"
+    ]
+  }
+]

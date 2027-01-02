@@ -1,0 +1,23 @@
+{
+  "id": "rss-01202709-014",
+  "title": "Agents Don’t Hallucinate",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "status": "draft",
+  "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "date": "Fri, 01 Jan 2027 09:22:21 -0600",
+  "popularity": "",
+  "summary": "作者分享了一篇关于“智能体不会产生幻觉”的文章，并附上 Lobsters 讨论链接，希望借此澄清过去一年在 Lobsters 和 Hacker News 上关于幻觉问题的讨论。",
+  "highlights": [
+    "讨论智能体与幻觉的关系",
+    "引用 Lobsters 上的相关讨论",
+    "面向对 AI 幻觉问题感兴趣的读者"
+  ],
+  "score": 4,
+  "tags": [
+    "AI",
+    "agents",
+    "hallucination",
+    "discussion"
+  ]
+}

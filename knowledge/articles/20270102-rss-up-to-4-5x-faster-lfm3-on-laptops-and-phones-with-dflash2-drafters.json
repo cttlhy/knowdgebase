@@ -1,0 +1,25 @@
+{
+  "id": "rss-21202618-018",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "status": "draft",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+  "popularity": "",
+  "summary": "LiquidAI 发布博客，介绍其 LFM3 模型配合 DFlash2 草稿模型（drafter）在笔记本和手机上最高可实现 4.5 倍推理加速。",
+  "highlights": [
+    "LFM3 在笔记本和手机上最高提速 4.5 倍",
+    "采用 DFlash2 草稿模型实现加速",
+    "面向端侧设备部署"
+  ],
+  "score": 7,
+  "tags": [
+    "LFM3",
+    "DFlash2",
+    "推理加速",
+    "端侧AI",
+    "LiquidAI",
+    "草稿模型"
+  ]
+}
